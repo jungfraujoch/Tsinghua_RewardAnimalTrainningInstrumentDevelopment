@@ -1,0 +1,281 @@
+{
+  "rebuild": true,
+  "bodies": 1,
+  "bounds_m": [
+    [
+      -0.207,
+      0.009,
+      -0.093,
+      -0.162,
+      0.027,
+      -0.0872
+    ]
+  ],
+  "mass": {
+    "mass_kg": 0.0014687999999999926,
+    "volume_m3": 1.4687999999999926e-06,
+    "density_kg_m3": 1000.0,
+    "cg_m": [
+      -0.18530392156862746,
+      0.017911764705882353,
+      -0.09080196078431373
+    ],
+    "inertia_cg_kg_m2": [
+      3.716590305882334e-08,
+      3.4941176470587705e-10,
+      -2.109035294117649e-09,
+      3.4941176470587705e-10,
+      2.3380326776470434e-07,
+      2.071058823529413e-10,
+      -2.109035294117649e-09,
+      2.071058823529413e-10,
+      2.6867209411764537e-07
+    ],
+    "inertia_origin_kg_m2": [
+      1.2618653183999937e-05,
+      -4.874774399999975e-06,
+      2.4711860159999875e-05,
+      -4.874774399999975e-06,
+      6.277903718399968e-05,
+      -2.3886835199999878e-06,
+      2.4711860159999875e-05,
+      -2.3886835199999878e-06,
+      5.1174892799999744e-05
+    ],
+    "tensor_cg_kg_m2": [
+      3.716590305882334e-08,
+      -3.4941176470587705e-10,
+      2.109035294117649e-09,
+      -3.4941176470587705e-10,
+      2.3380326776470434e-07,
+      -2.071058823529413e-10,
+      2.109035294117649e-09,
+      -2.071058823529413e-10,
+      2.6867209411764537e-07
+    ],
+    "tensor_origin_kg_m2": [
+      1.2618653183999937e-05,
+      4.874774399999975e-06,
+      -2.4711860159999875e-05,
+      4.874774399999975e-06,
+      6.277903718399968e-05,
+      2.3886835199999878e-06,
+      -2.4711860159999875e-05,
+      2.3886835199999878e-06,
+      5.1174892799999744e-05
+    ],
+    "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+  },
+  "features": [
+    {
+      "name": "收藏",
+      "type": "FavoriteFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "历史记录",
+      "type": "HistoryFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "选择集",
+      "type": "SelectionSetFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "传感器",
+      "type": "SensorFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "设计活页夹",
+      "type": "DocsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释",
+      "type": "NotesAreaFtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释区域1",
+      "type": "AnnotationViewFeat",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释1___EndTag___",
+      "type": "FtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "标注",
+      "type": "InkMarkupFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "光源与相机",
+      "type": "EnvFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "环境光源",
+      "type": "AmbientLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 1",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 2",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 3",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 4",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "实体",
+      "type": "SolidBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "曲面实体",
+      "type": "SurfaceBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "备注",
+      "type": "CommentsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "方程式",
+      "type": "EqnFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "材质 <未指定>",
+      "type": "MaterialFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "前视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "上视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "右视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "原点",
+      "type": "OriginProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tables",
+      "type": "ConfigTableFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Configuration Table",
+      "type": "NativeConfigurationTableFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图1",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Nano_Headerless_45x18_Upright",
+      "type": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图2",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "MCU_Component_Envelope",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图3",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Silicone_Bond_Pad_-202",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图4",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Silicone_Bond_Pad_-174",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    }
+  ]
+}

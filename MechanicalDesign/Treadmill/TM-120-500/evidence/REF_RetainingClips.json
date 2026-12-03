@@ -1,0 +1,329 @@
+{
+  "rebuild": true,
+  "bodies": 4,
+  "bounds_m": [
+    [
+      0.269,
+      0.07400000000000001,
+      0.091,
+      0.281,
+      0.0859160797830996,
+      0.09179999999999999
+    ],
+    [
+      0.269,
+      0.07400000000000001,
+      -0.0922,
+      0.281,
+      0.086,
+      -0.09140000000000001
+    ],
+    [
+      -0.281,
+      0.07400000000000001,
+      0.091,
+      -0.269,
+      0.0859160797830996,
+      0.09179999999999999
+    ],
+    [
+      -0.281,
+      0.07400000000000001,
+      -0.0922,
+      -0.269,
+      0.086,
+      -0.09140000000000001
+    ]
+  ],
+  "mass": {
+    "mass_kg": 0.0002009651432577029,
+    "volume_m3": 2.009651432577029e-07,
+    "density_kg_m3": 1000.0,
+    "cg_m": [
+      4.3450077287588614e-05,
+      0.07962246734188076,
+      -0.001816401248654073
+    ],
+    "inertia_cg_kg_m2": [
+      1.688028697685765e-06,
+      4.448482067410774e-11,
+      -1.4891223952882935e-10,
+      4.448482067410774e-11,
+      1.6886404289978398e-05,
+      -1.702554625131573e-09,
+      -1.4891223952882935e-10,
+      -1.702554625131573e-09,
+      1.5203041511118053e-05
+    ],
+    "inertia_origin_kg_m2": [
+      2.962757960533053e-06,
+      7.397443045326777e-10,
+      -1.6477296624051006e-10,
+      7.397443045326777e-10,
+      1.688706771639174e-05,
+      -3.0767409590994384e-08,
+      -1.6477296624051006e-10,
+      -3.0767409590994384e-08,
+      1.6477108106359888e-05
+    ],
+    "tensor_cg_kg_m2": [
+      1.688028697685765e-06,
+      -4.448482067410774e-11,
+      1.4891223952882935e-10,
+      -4.448482067410774e-11,
+      1.6886404289978398e-05,
+      1.702554625131573e-09,
+      1.4891223952882935e-10,
+      1.702554625131573e-09,
+      1.5203041511118053e-05
+    ],
+    "tensor_origin_kg_m2": [
+      2.962757960533053e-06,
+      -7.397443045326777e-10,
+      1.6477296624051006e-10,
+      -7.397443045326777e-10,
+      1.688706771639174e-05,
+      3.0767409590994384e-08,
+      1.6477296624051006e-10,
+      3.0767409590994384e-08,
+      1.6477108106359888e-05
+    ],
+    "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+  },
+  "features": [
+    {
+      "name": "收藏",
+      "type": "FavoriteFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "历史记录",
+      "type": "HistoryFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "选择集",
+      "type": "SelectionSetFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "传感器",
+      "type": "SensorFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "设计活页夹",
+      "type": "DocsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释",
+      "type": "NotesAreaFtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释区域1",
+      "type": "AnnotationViewFeat",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释1___EndTag___",
+      "type": "FtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "标注",
+      "type": "InkMarkupFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "光源与相机",
+      "type": "EnvFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "环境光源",
+      "type": "AmbientLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 1",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 2",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 3",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 4",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "实体",
+      "type": "SolidBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "曲面实体",
+      "type": "SurfaceBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "备注",
+      "type": "CommentsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "方程式",
+      "type": "EqnFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "材质 <未指定>",
+      "type": "MaterialFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "前视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "上视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "右视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "原点",
+      "type": "OriginProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tables",
+      "type": "ConfigTableFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Configuration Table",
+      "type": "NativeConfigurationTableFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图1",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Shaft_Ring_Pair_-92.2",
+      "type": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图2",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Open_C_Shaft_Ring_-275_-92.2",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图3",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Open_C_Shaft_Ring_275_-92.2",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图4",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Shaft_Ring_Pair_91.0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图5",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Open_C_Shaft_Ring_-275_91.0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图6",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Open_C_Shaft_Ring_275_91.0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    }
+  ]
+}

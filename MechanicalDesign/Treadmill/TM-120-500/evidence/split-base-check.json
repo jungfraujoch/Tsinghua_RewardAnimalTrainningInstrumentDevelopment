@@ -1,0 +1,74 @@
+{
+  "side_frames": 2,
+  "crossbeam_station_x_mm": [
+    -300,
+    0,
+    300
+  ],
+  "steps": "Y36 seating plane, side shoulders at Z ±78 mm",
+  "M4_screws_per_end": 1,
+  "M4_screw_count": 6,
+  "overall_geometry_extents_mm": [
+    [
+      -327.0,
+      331.2
+    ],
+    [
+      -8.0,
+      101.0
+    ],
+    [
+      -120.0,
+      120.0
+    ]
+  ],
+  "base_envelope_lwh_mm": [
+    654,
+    240,
+    100
+  ],
+  "existing_nonbase_native_files_unchanged": 24,
+  "fixed_bearing_cylindrical_faces_unchanged": [
+    [
+      11.1,
+      -96.0,
+      -92.25
+    ],
+    [
+      11.1,
+      -91.15,
+      -84.0
+    ],
+    [
+      11.1,
+      84.0,
+      90.94
+    ],
+    [
+      11.1,
+      92.04,
+      96.0
+    ],
+    [
+      11.5,
+      -118.0,
+      -100.0
+    ],
+    [
+      11.5,
+      -92.25,
+      -91.15
+    ],
+    [
+      11.5,
+      90.94,
+      92.04
+    ]
+  ],
+  "screw_head_to_belt_return_vertical_separation_mm": 14.0,
+  "components": 30,
+  "mates": 87,
+  "nominal_static_interferences": 0,
+  "physical_clamp_and_stiffness_validated": false,
+  "fastener_model": "M4 screw envelope, receiving nut or insert and tool access to be validated for physical production"
+}

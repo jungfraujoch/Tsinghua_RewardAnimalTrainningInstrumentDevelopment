@@ -1,0 +1,317 @@
+{
+  "rebuild": true,
+  "bodies": 1,
+  "bounds_m": [
+    [
+      -0.28,
+      0.07500000000000001,
+      -0.109,
+      -0.27,
+      0.08499999999999999,
+      0.096
+    ]
+  ],
+  "mass": {
+    "mass_kg": 0.010076476224015325,
+    "volume_m3": 1.0076476224015324e-05,
+    "density_kg_m3": 1000.0000000000001,
+    "cg_m": [
+      -0.27499999999999997,
+      0.07999999999999999,
+      -0.0033221156298383903
+    ],
+    "inertia_cg_kg_m2": [
+      3.375452634167067e-05,
+      -5.672330933682868e-40,
+      7.291407751012197e-23,
+      -5.672330933682868e-40,
+      3.375452634167067e-05,
+      5.380588940031178e-38,
+      7.291407751012197e-23,
+      5.380588940031178e-38,
+      8.039349263322679e-08
+    ],
+    "inertia_origin_kg_m2": [
+      9.835518272414411e-05,
+      -0.00022168247692833708,
+      9.205685268311463e-06,
+      -0.00022168247692833708,
+      0.0007958992493316048,
+      -2.678017532599698e-06,
+      9.205685268311463e-06,
+      -2.678017532599698e-06,
+      0.0008266033557674901
+    ],
+    "tensor_cg_kg_m2": [
+      3.375452634167067e-05,
+      5.672330933682868e-40,
+      -7.291407751012197e-23,
+      5.672330933682868e-40,
+      3.375452634167067e-05,
+      -5.380588940031178e-38,
+      -7.291407751012197e-23,
+      -5.380588940031178e-38,
+      8.039349263322679e-08
+    ],
+    "tensor_origin_kg_m2": [
+      9.835518272414411e-05,
+      0.00022168247692833708,
+      -9.205685268311463e-06,
+      0.00022168247692833708,
+      0.0007958992493316048,
+      2.678017532599698e-06,
+      -9.205685268311463e-06,
+      2.678017532599698e-06,
+      0.0008266033557674901
+    ],
+    "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+  },
+  "features": [
+    {
+      "name": "收藏",
+      "type": "FavoriteFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "历史记录",
+      "type": "HistoryFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "选择集",
+      "type": "SelectionSetFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "传感器",
+      "type": "SensorFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "设计活页夹",
+      "type": "DocsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释",
+      "type": "NotesAreaFtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释区域1",
+      "type": "AnnotationViewFeat",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释1___EndTag___",
+      "type": "FtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "标注",
+      "type": "InkMarkupFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "光源与相机",
+      "type": "EnvFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "环境光源",
+      "type": "AmbientLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 1",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 2",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 3",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 4",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "实体",
+      "type": "SolidBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "曲面实体",
+      "type": "SurfaceBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "备注",
+      "type": "CommentsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "方程式",
+      "type": "EqnFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "材质 <未指定>",
+      "type": "MaterialFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "前视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "上视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "右视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "原点",
+      "type": "OriginProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tables",
+      "type": "ConfigTableFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Configuration Table",
+      "type": "NativeConfigurationTableFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图1",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Main_D8",
+      "type": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图2",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Float_Groove_D7p6_W0p9",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图3",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Locate_Groove_D7p6_W0p9",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图4",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Float_End_D8",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图5",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Locate_End_D8",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图6",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Locating_Shoulder_D10",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图7",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Encoder_Shaft_D5_Length9",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    }
+  ]
+}

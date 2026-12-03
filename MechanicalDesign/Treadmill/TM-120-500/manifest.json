@@ -1,0 +1,206 @@
+[
+  {
+    "file": "TM-120-500.SLDASM",
+    "bytes": 473294,
+    "modified_at": "2026-12-03T17:24:19.629555+08:00",
+    "sha256": "6d2659046da3440d2048b9277553ef63435e537fce251dc598e53c1c85617a2c"
+  },
+  {
+    "file": "TM-120-500.step",
+    "bytes": 2168994,
+    "modified_at": "2026-12-03T16:17:27.609379+08:00",
+    "sha256": "c51f7fafa801aef4b088238360d7309cdcbb883211a25957e33593f84ffbac08"
+  },
+  {
+    "file": "parts/01_SideFrame_Left.SLDPRT",
+    "bytes": 781271,
+    "modified_at": "2026-12-03T16:16:45.259652+08:00",
+    "sha256": "9357a0d2bc0354ae6a2df200ed0e33b2a41a47459300e12cbcc0976aa151d446"
+  },
+  {
+    "file": "parts/01_SideFrame_Right.SLDPRT",
+    "bytes": 708073,
+    "modified_at": "2026-12-03T11:55:47.346734+08:00",
+    "sha256": "e32f5fac54952516102c13bf0b2b2697c78552a8321a5732ec46a327317441fa"
+  },
+  {
+    "file": "parts/01_T1_FixedCrossbeam.SLDPRT",
+    "bytes": 112768,
+    "modified_at": "2026-12-03T00:58:10.582341+08:00",
+    "sha256": "10edae7521137270b3897b3078d43d535f06d6bc4d8d3029d9097a5a692c19d7"
+  },
+  {
+    "file": "parts/01_T2_CenterCrossbeam.SLDPRT",
+    "bytes": 112903,
+    "modified_at": "2026-12-03T00:58:24.668240+08:00",
+    "sha256": "0a652fac30a1b809f97785d22192276a96725469a6f70fbb23f3c44c13c7314b"
+  },
+  {
+    "file": "parts/01_T3_TensionCrossbeam.SLDPRT",
+    "bytes": 113064,
+    "modified_at": "2026-12-03T00:58:38.628376+08:00",
+    "sha256": "e530918a910879561c342fafa887a3f0f8cddcbea6b0721e90de3a70308e0efe"
+  },
+  {
+    "file": "parts/02_POM_Deck.SLDPRT",
+    "bytes": 89688,
+    "modified_at": "2026-12-02T21:24:42.297953+08:00",
+    "sha256": "fc5b559702b139b21410103c34275ff8d107c0483f5b01b23211771ee594d194"
+  },
+  {
+    "file": "parts/03_ClosedBelt.SLDPRT",
+    "bytes": 94068,
+    "modified_at": "2026-12-02T21:24:42.462893+08:00",
+    "sha256": "c0e39880a1403c508be279491fc0dfe3d20525a94892fa08f0e21d97a83101e0"
+  },
+  {
+    "file": "parts/04_Roller_Fixed.SLDPRT",
+    "bytes": 178112,
+    "modified_at": "2026-12-02T21:24:41.863015+08:00",
+    "sha256": "319db403ff5b41fada1e055af66f09262df234babc25b83defb082b184592ac3"
+  },
+  {
+    "file": "parts/04_Roller_Tension.SLDPRT",
+    "bytes": 177386,
+    "modified_at": "2026-12-02T21:24:43.781287+08:00",
+    "sha256": "312a39952287e3823af0edf282fc52e00938948ab6cd600b6b5eb3fb94a14a7d"
+  },
+  {
+    "file": "parts/05_Shaft_-275.SLDPRT",
+    "bytes": 153061,
+    "modified_at": "2026-12-03T00:23:48.248503+08:00",
+    "sha256": "fffcb90df0732a04117448f13bb2ebc603b42c3b750cfa1b81662a2590edbf70"
+  },
+  {
+    "file": "parts/05_Shaft_275.SLDPRT",
+    "bytes": 150028,
+    "modified_at": "2026-12-03T00:24:25.595092+08:00",
+    "sha256": "63167ca3f406e904b74113d72c0d599e407795aa8ce07fc4a406a525a32870b2"
+  },
+  {
+    "file": "parts/06_ClosedSlider_-87.5.SLDPRT",
+    "bytes": 189559,
+    "modified_at": "2026-12-02T23:30:18.951006+08:00",
+    "sha256": "cd072bd321b1f55ee0353ef313bed19082844b5e3c634532243d5e8bb89ff5d8"
+  },
+  {
+    "file": "parts/06_ClosedSlider_87.5.SLDPRT",
+    "bytes": 207944,
+    "modified_at": "2026-12-03T00:26:11.368439+08:00",
+    "sha256": "4a28cec7738b4ef6eaf3537cbf5ebe3a0b2588eb183779cc3f0956e85c522166"
+  },
+  {
+    "file": "parts/08_Nano_USB_C.SLDPRT",
+    "bytes": 101358,
+    "modified_at": "2026-12-03T16:17:00.178932+08:00",
+    "sha256": "21be3418a654ebb5d53c9bdbd97daf1cdccf4dbeeb63c685b2a937054620d200"
+  },
+  {
+    "file": "parts/08_Service_Lid.SLDPRT",
+    "bytes": 79083,
+    "modified_at": "2026-12-03T16:17:07.240192+08:00",
+    "sha256": "32447a168fcebea4540a40e4a6683cb35696f8417523634e3bdcb623a859b648"
+  },
+  {
+    "file": "parts/10_M5_Adjuster_-87.5.SLDPRT",
+    "bytes": 165339,
+    "modified_at": "2026-12-02T22:49:56.470365+08:00",
+    "sha256": "da740591a1e7268e850f1ec17c9f38a0cd2ab00b62104be5d252c30cfc0a9fb3"
+  },
+  {
+    "file": "parts/10_M5_Adjuster_87.5.SLDPRT",
+    "bytes": 165497,
+    "modified_at": "2026-12-02T22:50:10.703624+08:00",
+    "sha256": "ab56415d2b2507f730007e6995208e0527b2138386e717738b6c83e07095bea2"
+  },
+  {
+    "file": "parts/11_M5_CaptiveNut_-87.5.SLDPRT",
+    "bytes": 105202,
+    "modified_at": "2026-12-02T21:47:18.030349+08:00",
+    "sha256": "e0989e51c2af5502231b7d030dfd3eb6a7ac09dfa9b9ea0b4369d63c428bc40f"
+  },
+  {
+    "file": "parts/11_M5_CaptiveNut_87.5.SLDPRT",
+    "bytes": 105522,
+    "modified_at": "2026-12-02T21:48:09.188233+08:00",
+    "sha256": "eb49a782ac53cdf59ca0c6af651fa70c85677b4d92dd52b3b42c56adff5a10ea"
+  },
+  {
+    "file": "parts/12_OuterRaceRetainer_-275_+1.SLDPRT",
+    "bytes": 109683,
+    "modified_at": "2026-12-03T00:24:07.147893+08:00",
+    "sha256": "49eb04205ad9e21bcce1ba6f333e7e0a6f1366dbc9f84755696e822581abf83f"
+  },
+  {
+    "file": "parts/12_OuterRaceRetainer_-275_-1.SLDPRT",
+    "bytes": 110756,
+    "modified_at": "2026-12-03T00:23:57.593916+08:00",
+    "sha256": "120ccb470a623864696625e93561e88e970a229c030a9037a4ce3d8b56f33ba5"
+  },
+  {
+    "file": "parts/12_OuterRaceRetainer_275_+1.SLDPRT",
+    "bytes": 109884,
+    "modified_at": "2026-12-03T00:24:43.726946+08:00",
+    "sha256": "195005a447532e2cd1f837748cc78f1723f27176a7f29868450240d930429aa0"
+  },
+  {
+    "file": "parts/12_OuterRaceRetainer_275_-1.SLDPRT",
+    "bytes": 109382,
+    "modified_at": "2026-12-03T00:24:34.644860+08:00",
+    "sha256": "5dca0b91701e4d653bcbcc337cd336fa12d9f6cf7844616c5aed6d54a9c66827"
+  },
+  {
+    "file": "parts/REF608_-275_-87.5.SLDPRT",
+    "bytes": 95866,
+    "modified_at": "2026-12-02T21:24:43.077049+08:00",
+    "sha256": "ec8126473d8206c7d7ce7537eed3863f22f6b91ef8ee0a56a0ad996c05af4687"
+  },
+  {
+    "file": "parts/REF608_-275_87.5.SLDPRT",
+    "bytes": 96507,
+    "modified_at": "2026-12-02T21:24:43.408550+08:00",
+    "sha256": "46c81815550a37b5bba6b1833d796633ad82e2f2532d3ac693b50c214d5588dd"
+  },
+  {
+    "file": "parts/REF608_275_-87.5.SLDPRT",
+    "bytes": 96451,
+    "modified_at": "2026-12-02T21:24:44.893828+08:00",
+    "sha256": "023ec494abeef7734cbbfc7bbed320e67d4a2477af10c2374ec2f6541866d6d7"
+  },
+  {
+    "file": "parts/REF608_275_87.5.SLDPRT",
+    "bytes": 96601,
+    "modified_at": "2026-12-02T21:24:45.668583+08:00",
+    "sha256": "22fc636e32fd221cc84fe0e9486d7400f599847e38c302c16e5009d708298936"
+  },
+  {
+    "file": "parts/REF_AdjusterWashers.SLDPRT",
+    "bytes": 77024,
+    "modified_at": "2026-12-02T22:50:18.730030+08:00",
+    "sha256": "43204c451d20fc699ad07a3726922f23510c319cad4697e4074046bfa577b786"
+  },
+  {
+    "file": "parts/REF_Crossbeam_M4_Screws.SLDPRT",
+    "bytes": 111216,
+    "modified_at": "2026-12-03T01:00:48.978600+08:00",
+    "sha256": "d69418cf862d160eb278740f4ec869c280271d75a6dd61ada0670b5c63349d0d"
+  },
+  {
+    "file": "parts/REF_Four_M6_Fasteners.SLDPRT",
+    "bytes": 119283,
+    "modified_at": "2026-12-02T21:49:03.763565+08:00",
+    "sha256": "03e3085b72d7f0eaa2f2c412d4dd1dc59704161491c41f098394cbe63932fbd4"
+  },
+  {
+    "file": "parts/REF_HEDR5420_ES214.SLDPRT",
+    "bytes": 113757,
+    "modified_at": "2026-12-02T21:24:45.514034+08:00",
+    "sha256": "e1c1c3e967ab529c5d2627f3dcd01b09d0c106bfd3b3f0dbc9299c8ea5cfb5f4"
+  },
+  {
+    "file": "parts/REF_RetainingClips.SLDPRT",
+    "bytes": 106150,
+    "modified_at": "2026-12-03T00:25:50.395482+08:00",
+    "sha256": "a6e663a60ac0dfec7e48c87bec2380018f850af453533207ebc46acf6ca4fbf4"
+  }
+]

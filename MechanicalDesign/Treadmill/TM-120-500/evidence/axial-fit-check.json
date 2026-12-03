@@ -1,0 +1,41 @@
+{
+  "axes": {
+    "fixed_roller": {
+      "x_mm": -275,
+      "locating_end": "+Z",
+      "floating_end": "-Z"
+    },
+    "tension_roller": {
+      "x_mm": 275,
+      "locating_end": "+Z",
+      "floating_end": "-Z"
+    }
+  },
+  "locator": {
+    "total_endplay_acceptance_mm": [
+      0.05,
+      0.15
+    ],
+    "geometric_nominal_external_stack_mm": 0.09,
+    "shaft_ring_side_mm": 0.05,
+    "housing_ring_side_mm": 0.04,
+    "bearing_internal_endplay_mm": null,
+    "hardware_acceptance_pending": true
+  },
+  "floating": {
+    "outboard_ring_to_inner_race_nominal_mm": 0.4,
+    "target_mm": [
+      0.3,
+      0.5
+    ],
+    "inner_race_to_roller_outer_envelope_nominal_mm": 11.0,
+    "axial_slip_fit_requires_physical_bore_shaft_check": true
+  },
+  "retained_parts": "four 608 bearings, four bore rings, four shaft rings",
+  "shaft_grooves_mm": {
+    "diameter": 7.6,
+    "width": 0.9
+  },
+  "ring_models": "split envelopes without tool lugs",
+  "verified": "Exported STEP face edges, SolidWorks feature evidence, saved assembly rebuild/reopen, references and nominal interference"
+}

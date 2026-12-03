@@ -1,0 +1,337 @@
+{
+  "document_id": "R2-C01",
+  "date": "2026-12-02",
+  "workflow_rules": "MDR-1.0 已获用户批准",
+  "status": "candidate_pending_user_confirmation",
+  "scope": "补做现有R2结构确认，不改变CAD，不追认所有既有参数",
+  "approval": {
+    "message": null,
+    "date": null,
+    "approved_ids": [],
+    "approved_scope": null
+  },
+  "parameters": {
+    "maximum_animal_mass_kg": null,
+    "maximum_speed_m_s": null,
+    "final_running_height_mm": null,
+    "material": null,
+    "one_piece_manufacturing_method": null
+  },
+  "model": "output/treadmill/solidworks-R2/deliverable/TM-120-500_R2.SLDASM",
+  "modules": {
+    "M01": "一体底架",
+    "M02": "四脚固定",
+    "M03": "张紧机构",
+    "M04": "闭合履带",
+    "M05": "承托板",
+    "M06": "滚筒与轴承",
+    "M07": "编码器"
+  },
+  "rows": [
+    {
+      "id": "F01",
+      "title": "编码器约束",
+      "value": "必须符合附件编码器参数",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "型号、轴径、供电及安装接口对照附件",
+      "module_ids": [
+        "M07"
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "面包板接口",
+      "value": "M6螺纹、25 mm孔距",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "安装中心对应孔阵",
+      "module_ids": [
+        "M02"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "四脚固定",
+      "value": "四条腿，每腿一个槽型固定孔",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "模型中四个槽、四个固定点",
+      "module_ids": [
+        "M02"
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "主承载框架",
+      "value": "一体件优先，框架不分段",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "底架单实体；工艺另见P05",
+      "module_ids": [
+        "M01"
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "材料优先级",
+      "value": "功能不受影响时优先塑料",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "BOM与受力/配合需求对照",
+      "module_ids": [
+        "M01"
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "脚板外形",
+      "value": "螺丝所在脚板需要倒角",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "现状四角C4；具体值见P04",
+      "module_ids": [
+        "M01",
+        "M02"
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "跑步面",
+      "value": "履带上方不设置遮挡板",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "轴测及俯视核对",
+      "module_ids": [
+        "M04",
+        "M05"
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "接污盘",
+      "value": "不需要接污盘",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "BOM和模型均无此件",
+      "module_ids": [
+        "M01",
+        "M05"
+      ]
+    },
+    {
+      "id": "F09",
+      "title": "尾线与线槽",
+      "value": "取消编码器线槽；尾线不穿面包板",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "模型无专用线槽，实体尾线未建模",
+      "module_ids": [
+        "M07"
+      ]
+    },
+    {
+      "id": "F10",
+      "title": "编码器固定",
+      "value": "直接固定在支架侧面",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "一体侧安装面，无独立转接板",
+      "module_ids": [
+        "M07"
+      ]
+    },
+    {
+      "id": "F11",
+      "title": "松紧调节",
+      "value": "必须有可调履带张紧机构",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "调节、止转、啮合、行程、锁紧核对",
+      "module_ids": [
+        "M03"
+      ]
+    },
+    {
+      "id": "F12",
+      "title": "减少零件",
+      "value": "在不影响功能的前提下减少数量",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "区分自制件、CAD组件及实物BOM",
+      "module_ids": [
+        "M01"
+      ]
+    },
+    {
+      "id": "F13",
+      "title": "闭合履带装配",
+      "value": "一体框架必须考虑安装、更换履带",
+      "status": "已明确要求",
+      "source": "用户本聊天明确要求",
+      "check": "先放环带/滚筒，再侧向穿轴及装轴承",
+      "module_ids": [
+        "M01",
+        "M04",
+        "M05",
+        "M06"
+      ]
+    },
+    {
+      "id": "P01",
+      "title": "有效跑步区",
+      "value": "120×500 mm；原需求为暂定",
+      "status": "暂定，待冻结",
+      "source": "原需求说明明确为暂定",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M04"
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "外廓与高度",
+      "value": "底架约654×240×104；跑步面101 mm",
+      "status": "现状，待确认",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M01"
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "具体编码器",
+      "value": "HEDR-5420-ES214；Ø5轴段长9 mm",
+      "status": "现状，待确认",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M07"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "固定槽与倒角",
+      "value": "槽20×8；安装600×200；脚板C4",
+      "status": "现状，待确认",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M01",
+        "M02"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "一体制造方式",
+      "value": "整件超H2D包络；制造方式未选定",
+      "status": "未决定，不放行",
+      "source": "H2D资源与一体要求存在制造约束",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M01"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "正式材料",
+      "value": "塑料牌号、打印工艺；承托板POM候选",
+      "status": "未决定",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M01",
+        "M05"
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "张紧细节",
+      "value": "双侧M5拉紧、10 mm行程、M3锁紧",
+      "status": "现状，待确认",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M03"
+      ]
+    },
+    {
+      "id": "P08",
+      "title": "环带及滚筒",
+      "value": "带宽130、假定厚1；滚筒Ø40；轴距550～560",
+      "status": "现状，待选型",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M03",
+        "M04",
+        "M06"
+      ]
+    },
+    {
+      "id": "P09",
+      "title": "轴承与轴定位",
+      "value": "金属Ø8轴、608轴承、轴肩/外挡圈",
+      "status": "现状，待确认",
+      "source": "R2现状；不是批准记录",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M06"
+      ]
+    },
+    {
+      "id": "P10",
+      "title": "动物载荷与速度",
+      "value": "最大体重、最高速度均未确定",
+      "status": "未决定",
+      "source": "用户已明确目前未确定",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M04"
+      ]
+    },
+    {
+      "id": "P11",
+      "title": "最终跑步面高度",
+      "value": "未确定；101 mm仅为模型假定",
+      "status": "未决定",
+      "source": "用户已明确目前未确定",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M01",
+        "M04"
+      ]
+    },
+    {
+      "id": "P12",
+      "title": "使用与验收",
+      "value": "夹点措施、公差、阻力、清洁及验收指标",
+      "status": "未决定",
+      "source": "不得自行加回上盖或虚填标准",
+      "check": "按确认结果更新相应模型/BOM及验收项",
+      "module_ids": [
+        "M04",
+        "M06"
+      ]
+    },
+    {
+      "id": "V01",
+      "title": "已有CAD证据",
+      "value": "21组件、60配合、106完全定义草图、静态零干涉",
+      "status": "检查记录",
+      "source": "交付verification.json",
+      "check": "源文件引用完整；不是实物验收",
+      "module_ids": []
+    },
+    {
+      "id": "V02",
+      "title": "实物证据",
+      "value": "未完成打印、装配、载荷、阻力或动物使用验证",
+      "status": "未验证",
+      "source": "R2现状；不是批准记录",
+      "check": "实测结果独立记录，不以CAD代替",
+      "module_ids": []
+    }
+  ]
+}

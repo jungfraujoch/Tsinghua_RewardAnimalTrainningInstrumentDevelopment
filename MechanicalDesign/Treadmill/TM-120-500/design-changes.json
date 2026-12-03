@@ -1,0 +1,332 @@
+{
+  "baseline": "R4",
+  "components": 25,
+  "changes": {
+    "M01": "Two captive, removable bore retaining rings independently retain the fixed roller bearings",
+    "M03": "One bore retaining ring per tension slider travels with the slider",
+    "M06": "Opposed shaft circlips retained for both axles; bearing outer rings have an inboard seat step and outboard removable stop",
+    "M07": "Encoder is not part of the axial load path"
+  },
+  "groove_diameter_mm": 23,
+  "groove_width_mm": 1.1,
+  "ring_thickness_mm": 1.0,
+  "real_hardware_and_proof_load": "pending physical check; ring CAD is a simplified installed envelope",
+  "axial_fit_update": {
+    "axes": {
+      "fixed_roller": {
+        "x_mm": -275,
+        "locating_end": "+Z",
+        "floating_end": "-Z"
+      },
+      "tension_roller": {
+        "x_mm": 275,
+        "locating_end": "+Z",
+        "floating_end": "-Z"
+      }
+    },
+    "locator": {
+      "total_endplay_acceptance_mm": [
+        0.05,
+        0.15
+      ],
+      "geometric_nominal_external_stack_mm": 0.09,
+      "shaft_ring_side_mm": 0.05,
+      "housing_ring_side_mm": 0.04,
+      "bearing_internal_endplay_mm": null,
+      "hardware_acceptance_pending": true
+    },
+    "floating": {
+      "outboard_ring_to_inner_race_nominal_mm": 0.4,
+      "target_mm": [
+        0.3,
+        0.5
+      ],
+      "inner_race_to_roller_outer_envelope_nominal_mm": 11.0,
+      "axial_slip_fit_requires_physical_bore_shaft_check": true
+    },
+    "retained_parts": "four 608 bearings, four bore rings, four shaft rings",
+    "shaft_grooves_mm": {
+      "diameter": 7.6,
+      "width": 0.9
+    },
+    "ring_models": "split envelopes without tool lugs",
+    "verified": "Exported STEP face edges, SolidWorks feature evidence, saved assembly rebuild/reopen, references and nominal interference"
+  },
+  "split_base_update": {
+    "side_frames": 2,
+    "crossbeam_station_x_mm": [
+      -300,
+      0,
+      300
+    ],
+    "steps": "Y36 seating plane, side shoulders at Z ±78 mm",
+    "M4_screws_per_end": 1,
+    "M4_screw_count": 6,
+    "overall_geometry_extents_mm": [
+      [
+        -327.0,
+        331.2
+      ],
+      [
+        -8.0,
+        101.0
+      ],
+      [
+        -120.0,
+        120.0
+      ]
+    ],
+    "base_envelope_lwh_mm": [
+      654,
+      240,
+      100
+    ],
+    "existing_nonbase_native_files_unchanged": 24,
+    "fixed_bearing_cylindrical_faces_unchanged": [
+      [
+        11.1,
+        -96.0,
+        -92.25
+      ],
+      [
+        11.1,
+        -91.15,
+        -84.0
+      ],
+      [
+        11.1,
+        84.0,
+        90.94
+      ],
+      [
+        11.1,
+        92.04,
+        96.0
+      ],
+      [
+        11.5,
+        -118.0,
+        -100.0
+      ],
+      [
+        11.5,
+        -92.25,
+        -91.15
+      ],
+      [
+        11.5,
+        90.94,
+        92.04
+      ]
+    ],
+    "screw_head_to_belt_return_vertical_separation_mm": 14.0,
+    "components": 30,
+    "mates": 87,
+    "nominal_static_interferences": 0,
+    "physical_clamp_and_stiffness_validated": false,
+    "fastener_model": "M4 screw envelope, receiving nut or insert and tool access to be validated for physical production"
+  },
+  "crossbeam_height_update": {
+    "nominal_base_lwh_mm": [
+      654,
+      240,
+      100
+    ],
+    "unchanged_overall_geometry_extents_mm": [
+      [
+        -327.0,
+        331.2
+      ],
+      [
+        -8.0,
+        101.0
+      ],
+      [
+        -120.0,
+        120.0
+      ]
+    ],
+    "unchanged_non_base_parts": 24,
+    "beam_bottom_and_side_rail_lower_edge_y_mm": 34,
+    "beam_top_y_mm": 46,
+    "seat_y_mm": 40,
+    "heads_top_y_mm": 49,
+    "head_count": 6,
+    "head_envelope_diameter_mm": 7,
+    "belt_return_min_y_mm": 59,
+    "head_to_belt_return_vertical_mm": 10,
+    "components": 30,
+    "static_interferences": 0,
+    "vertical_tool_access": "Middle crossbeam screws are beneath deck and side support lip; direct top drive is obstructed.",
+    "assembly_access": "Preassemble frame before belt and deck. Use a compact offset driver from inside.",
+    "tool_working_pose": {
+      "six_screw_working_poses_checked": true,
+      "frame_only_static_collisions": [],
+      "collisions_with_installed_nonframe_parts": [],
+      "probe": {
+        "bit_cross_section_mm": [
+          6,
+          6
+        ],
+        "tip_y_mm": 49,
+        "handle_y_mm": [
+          60,
+          66
+        ],
+        "handle_runs_toward_inboard_z_mm": 15
+      },
+      "scope": "SolidWorks static probe at engagement pose; no entry or turning sweep; before-belt assembly workflow"
+    }
+  },
+  "side_guards_update": {
+    "guard_height_above_belt_mm": 100,
+    "belt_y_mm": 101,
+    "guard_top_y_mm": 201,
+    "guard_x_span_mm": [
+      -248.0,
+      248.0
+    ],
+    "guard_thickness_mm": 8,
+    "profile_radius_mm": 8,
+    "clear_width_between_guards_mm": 156,
+    "lateral_belt_clearance_each_side_mm": 13,
+    "unchanged_parts": 28,
+    "m03_first_nominal_m3_axis_x_mm": 260,
+    "m03_m3_axis_checks_x_mm": [
+      260.0,
+      270.0,
+      290.0,
+      300.0
+    ],
+    "m03_nominal_driver_diameter_mm": 10,
+    "guard_to_driver_x_clearance_mm": 7,
+    "slider_travel_mm": [
+      0,
+      10
+    ],
+    "m05_tool_scope_note": "M5 adjuster approached along +X from outside the end wall. Guard ends at X248, before the M03 slider/tool operating zone. Static and dimensional checks; no practical tool or assembly sweep.",
+    "components": 30,
+    "nominal_static_interferences": 0
+  },
+  "nano_integration": {
+    "modeled_enclosure_outer_mm": [
+      65,
+      30,
+      16
+    ],
+    "USB_port_direction": "-X",
+    "usb_rectangular_probe_lwh_mm": [
+      40,
+      14,
+      10
+    ],
+    "usb_probe_x_mm": [
+      -260,
+      -220
+    ],
+    "lid_removal_direction": "-Z",
+    "lid_withdrawal_mm": 20,
+    "candidate_probe_static_interferences": 0,
+    "components": 33,
+    "scope": "Straight plug-body corridor and lid withdrawal envelope. Actual connector dimensions, screw-drive tool, cable bend, release and PCB extraction require physical validation.",
+    "unchanged_existing_native_parts": 29,
+    "overall_extents_mm": [
+      [
+        -327.0,
+        331.2
+      ],
+      [
+        -8.0,
+        201.0
+      ],
+      [
+        -120.0,
+        120.0
+      ]
+    ],
+    "pcb_mm": [
+      45,
+      18
+    ],
+    "housing_attached_to": "01_SideFrame_Left",
+    "encoder_connections": {
+      "A": "D2",
+      "B": "D3",
+      "VCC": "5V",
+      "GND": "GND"
+    },
+    "lid_mount": "Two candidate M2 pilot/clearance pairs; physical screws not represented",
+    "cable_clip": "split nominal clip with two axial flanges; grip and compliance depend on cable and material"
+  },
+  "nano_inboard_update": {
+    "covers_position": "inboard",
+    "cover_insertion": "from +X toward -X",
+    "cover_withdrawal_mm": 64,
+    "USB_port_direction": "+X",
+    "USB_plug_candidate_envelope_mm": [
+      40,
+      12,
+      10
+    ],
+    "nominal_probe_interferences": 0,
+    "scope": "Straight assembly envelopes from the cover exit and connector end face. Actual plug radius, guide fit, cable bends and silicone require physical validation.",
+    "components": 33,
+    "housing_xzy_mm": [
+      65,
+      16,
+      30
+    ],
+    "exterior_flush_z_mm": -96,
+    "board_x_y_mm": [
+      45,
+      18
+    ],
+    "cover_slide_end_x_mm": -91.2,
+    "center_crossbeam_first_x_mm": -6,
+    "cover_exit_to_center_crossbeam_nominal_x_gap_mm": 85.2,
+    "cover_to_belt_return_nominal_y_gap_mm": 26.9,
+    "cover_clearance_in_vertical_slot_mm_each": 0.2,
+    "encoder_entry_direction": "-X",
+    "native_non_M08_parts_unchanged": 29
+  },
+  "nano_port_finish": {
+    "wire_hole_diameter_mm": 3.2,
+    "wire_hole_center_yz_mm": [
+      18.2,
+      -89.0
+    ],
+    "usb_external_chamfer_mm": 0.5,
+    "usb_direction": "+X",
+    "removed": [
+      "separate cable clip",
+      "solid USB-C socket envelope"
+    ],
+    "nonmodified_native_parts": 30,
+    "components": 32,
+    "nominal_static_interferences": 0
+  },
+  "nano_removal": {
+    "active_M08_geometry": false,
+    "removed_components": [
+      "08_Nano_USB_C.SLDPRT",
+      "08_Service_Lid.SLDPRT"
+    ],
+    "unchanged_native_parts": 29,
+    "components": 30,
+    "nominal_static_interferences": 0,
+    "encoder_retained": true
+  },
+  "nano_restore": {
+    "reinstated_M08_frame_features": true,
+    "rebuilt_Nano_and_lid": true,
+    "components": 32,
+    "nominal_static_interferences": 0,
+    "checked_STEP": [
+      "flush Z=-96",
+      "sliding cover",
+      "round D3.2 inlet",
+      "C0.5 USB-C rim"
+    ],
+    "unchanged_native_parts": 29
+  }
+}

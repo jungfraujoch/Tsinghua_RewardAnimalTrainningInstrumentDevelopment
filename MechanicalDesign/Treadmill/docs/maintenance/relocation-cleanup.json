@@ -1,0 +1,252 @@
+{
+  "removed_files": [
+    {
+      "reason": "Review report references deleted temporary preview BMP files",
+      "bytes": 8435,
+      "sha256": "e98800b186e5b0542fa26a3371de5aeff9d44eef6e1b4b5d4b2fad6797636c0f",
+      "path": "Treadmill\\TM-120-500\\previews\\TM-120-500_review_report.json"
+    },
+    {
+      "reason": "One-time relocation verification helper completed",
+      "bytes": 3433,
+      "sha256": "642d5d3a6ef9949c30d88492b2b9f7cf175f69a4a55f99cfb8a1269e9d1ab2a0",
+      "path": "Treadmill\\tools\\cad\\_relocation_check.py"
+    },
+    {
+      "sha256": "5774DD86A331A87894A6A814F29A4A8A80DE3AB17D521C90C25A715B2B8B394B",
+      "reason": "Review summary referenced deleted temporary previews",
+      "bytes": 1021,
+      "path": "Treadmill\\TM-120-500\\previews\\TM-120-500_review_summary.md"
+    },
+    {
+      "sha256": "03B45C30675765346AE782664F6E93EAC26792E4BA575DC00DB2B84C111087B7",
+      "reason": "Obsolete one-time migration script for retired folder layout",
+      "bytes": 4138,
+      "path": "tools\\maintenance\\clean_workspace.ps1"
+    },
+    {
+      "sha256": "CBC96149B2A2E6FD6037E832588052F2A7D6E887BCC9E1617CB41EFA9E092793",
+      "reason": "Obsolete one-time migration script for retired folder layout",
+      "bytes": 3072,
+      "path": "tools\\maintenance\\finalize_workspace.py"
+    },
+    {
+      "sha256": "1360F8F36BF8DBA05B438F82CC96789E3F26F814D5DA067BEE46321AFC5BBEB8",
+      "reason": "Obsolete one-time migration script for retired folder layout",
+      "bytes": 11354,
+      "path": "tools\\maintenance\\make_review.py"
+    },
+    {
+      "sha256": "7E7DCB1F61DF36EC3E60740695A115584F80B90965A317DCF5F29462F7BCBB42",
+      "reason": "Obsolete one-time migration script for retired folder layout",
+      "bytes": 3619,
+      "path": "tools\\maintenance\\prepare_workspace.py"
+    },
+    {
+      "sha256": "24620B0A1500874DBDE1C4BD69EFB56B3DBA89F346BF5F27CEADFF9CE53D61B7",
+      "reason": "Documentation for removed one-time migration scripts",
+      "bytes": 682,
+      "path": "tools\\maintenance\\README.md"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\__pycache__\\pythoncom.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 1263,
+      "sha256": "7ce35ce53e60cf764771f133a12ae009abc26324d839a731fd1a2542cf824f50"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\__init__.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 6954,
+      "sha256": "adaa59ca35eb58f3931af056d15e567460cc7d7ffcbe32ba2fd8b217101e4b50"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_comobject.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 20548,
+      "sha256": "4d450ec119f03da2f836fa07687331ba3cece6d5d36d873a2625d3513edb9666"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_memberspec.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 34320,
+      "sha256": "3253b234ce961bc646c0bf054f914e7e70b79c94dce8feaf39b42215631f3bf1"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_meta.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 2502,
+      "sha256": "a9a82779e8c63ec0d7e397276292ea37baa4245171add74e2f27259c4bf2a285"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_npsupport.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 5116,
+      "sha256": "a37e85acc274e53b5578cd4facc6a53a6c6435ce628a7523032fff6631b16995"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_safearray.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 5811,
+      "sha256": "3a52f5ae2e1e956e87392f0850026661bd5b396b4846e9e24cf396a0f7e40fad"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_tlib_version_checker.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 1196,
+      "sha256": "697abf41b810bf66cc927cc02f1502cd280b37faa4ffec1f658556c94ffffc49"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\_vtbl.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 18860,
+      "sha256": "532c9b185b1f7eb3ee6462920e4657b8f4e1d333fb22811116cbf60fbdb148fa"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\automation.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 46638,
+      "sha256": "c747882ab6aa9b11885ab07c7b9697407d67ccb1f3d20f601e0d33dbf41bf877"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\errorinfo.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 8300,
+      "sha256": "bcfd80cf90c8f4d6c543f7d8abcbc48b33a3e1e017ade3de50c4ce09a2ecedd3"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\GUID.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 5247,
+      "sha256": "a82a4637fb03002e3447419c27bea8525dc3a83e560710042dd4395c90e5ede8"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\hresult.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 4167,
+      "sha256": "950c4e1194327cab905d126fbc932120b6fe3b0ac5b1ec7a6e20ce9363bc9a35"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\patcher.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 2720,
+      "sha256": "18c974c61af6c5cbaf5f94a0ab2619a741c7e1cd416742c07ba3877a87d515d3"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\safearray.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 22142,
+      "sha256": "1c999b68e3eb7e5da7c75605843e18b60c529186632e04ad92cc73a17e79c01c"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\__pycache__\\typeinfo.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 47139,
+      "sha256": "a2785e81523406f8769a18849e594c9faf3570f797aeff7bb923623bb21d773f"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\__init__.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 948,
+      "sha256": "198eb656cf22032eca97610a708564e253ccf9c4471a9e89da6bad333830b536"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\_cominterface_meta_patcher.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 6356,
+      "sha256": "a0829dc95ca81442d9d14e9ed33ebf97581ca2ab65a8c5d784f94b37a82ff975"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\activeobj.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 2856,
+      "sha256": "ccce85cf6879fefe9e83537b7774248779c552221c7638dc589bcdbc3048a9fb"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\bstr.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 2095,
+      "sha256": "5aa719217083f63e35fadef78bdc4fc96934bee2a6c12877bc2622458cc28916"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\instancemethod.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 766,
+      "sha256": "a757c98e71062c9576cd7a0b7d0fe71a9b5ea13cb10bdabcdb49e9f601b1d149"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\misc.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 12965,
+      "sha256": "39c6edfa76ec84b49f8ba62671f32dc43172bece48830d0d8eb1a57f6ad21d45"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\comtypes\\_post_coinit\\__pycache__\\unknwn.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 15157,
+      "sha256": "9a5f0c3529ffdd1f730fd8be381beac91599d717841b650d16e07b5e0bdc1ff2"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32\\lib\\__pycache__\\pywintypes.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 3897,
+      "sha256": "46cdcd8e5d78fd730bc50d6f36720c7d529e805d98579bd293d94d9539f8e09b"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32\\lib\\__pycache__\\winerror.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 348649,
+      "sha256": "a6f1d1bb921ce8d6ff12a6dee96c1359a53e20e6ffeca972ca55d02f4bcc7268"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\__pycache__\\__init__.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 3831,
+      "sha256": "7ea270d9b7c32a1894aaa9dd12460a3425c71278bd66f34b7b633597d355828c"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\client\\__pycache__\\__init__.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 29175,
+      "sha256": "acfc764a97deea811bf543f5d36f4e2ae81f5958dc6a4e7340d18ea34f1375c1"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\client\\__pycache__\\build.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 28244,
+      "sha256": "e583510a8f66806cfe384b16d9d82228c256054683a9298d514fe6e8c0b55cfa"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\client\\__pycache__\\CLSIDToClass.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 2371,
+      "sha256": "edf29018e825113dd47fea3210a92d83abf3e690c4f185891e93036c01d16dbe"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\client\\__pycache__\\dynamic.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 30928,
+      "sha256": "a07890887fd90fcb53a8d3aa967473400fbb25368ef9fd448886194972485e36"
+    },
+    {
+      "path": "Treadmill\\.cad-python\\win32com\\client\\__pycache__\\gencache.cpython-313.pyc",
+      "reason": "Python bytecode cache recreated during SolidWorks verification",
+      "bytes": 29104,
+      "sha256": "9633e79e7edeb1ea1df50dce72b6c44bb282cbcdddb6ef858533cf3ae07b471d"
+    }
+  ],
+  "date": "2026-12-03",
+  "removed_count": 644,
+  "removed_bytes": 7372317,
+  "retained": "Current TM-120-500 CAD, STEP, previews, verification evidence, design records, CAD inputs and build history",
+  "action": "Treadmill folder organization and stale-file cleanup",
+  "removed_groups": [
+    {
+      "reason": "Generated Python bytecode caches removed",
+      "bytes": 6586298,
+      "files": 605,
+      "path": "Treadmill/.cad-python/**/__pycache__ and Treadmill/tools/cad/__pycache__"
+    }
+  ],
+  "audit_note": "605 cache-file names and hashes were removed from the transient manifest during consolidation; the cache roots, total count and total bytes are retained here. Individual hashes remain in prior tool output only."
+}

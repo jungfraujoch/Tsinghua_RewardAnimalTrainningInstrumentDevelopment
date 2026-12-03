@@ -1,0 +1,15 @@
+{
+  "reason": "R2 cloning inputs; not historical deliverables",
+  "mapping": {
+    "TM02_POM_Deck": "R2_02_POM_Deck",
+    "TM03_ClosedBelt_Envelope": "R2_03_ClosedBelt",
+    "TM04_Roller_Fixed": "R2_04_Roller_Fixed",
+    "TM04_Roller_Tension": "R2_04_Roller_Tension",
+    "REF_HEDR5420_ES214_Envelope": "R2_REF_HEDR5420_ES214",
+    "REF608_-275_-87.5": "R2_REF608_-275_-87.5",
+    "REF608_-275_87.5": "R2_REF608_-275_87.5",
+    "REF608_275_-87.5": "R2_REF608_275_-87.5",
+    "REF608_275_87.5": "R2_REF608_275_87.5"
+  },
+  "source": "Final verified R2 native solids"
+}

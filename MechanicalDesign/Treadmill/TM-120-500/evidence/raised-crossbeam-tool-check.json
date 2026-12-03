@@ -1,0 +1,18 @@
+{
+  "six_screw_working_poses_checked": true,
+  "frame_only_static_collisions": [],
+  "collisions_with_installed_nonframe_parts": [],
+  "probe": {
+    "bit_cross_section_mm": [
+      6,
+      6
+    ],
+    "tip_y_mm": 49,
+    "handle_y_mm": [
+      60,
+      66
+    ],
+    "handle_runs_toward_inboard_z_mm": 15
+  },
+  "scope": "SolidWorks static probe at engagement pose; no entry or turning sweep; before-belt assembly workflow"
+}

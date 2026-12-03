@@ -1,0 +1,950 @@
+{
+  "rebuild": true,
+  "bodies": 0,
+  "bounds_m": [],
+  "mass": {
+    "mass_kg": 3.0257670350816217,
+    "volume_m3": 0.0030257670350816216,
+    "density_kg_m3": 1000.0,
+    "cg_m": [
+      -0.002983770984603226,
+      0.0869494889410119,
+      -0.000764074195518732
+    ],
+    "inertia_cg_kg_m2": [
+      0.02294605975224558,
+      0.00022605225991815,
+      0.0005189510328325989,
+      0.00022605225991815,
+      0.11333261343654222,
+      0.00010233990932988782,
+      0.0005189510328325989,
+      0.00010233990932988782,
+      0.10047152113105431
+    ],
+    "inertia_origin_kg_m2": [
+      0.045823271394474605,
+      -0.0005589447583806804,
+      0.0005258492443407562,
+      -0.0005589447583806804,
+      0.11336131797663397,
+      -9.867952826647365e-05,
+      0.0005258492443407562,
+      -9.867952826647365e-05,
+      0.1233739043710442
+    ],
+    "tensor_cg_kg_m2": [
+      0.02294605975224558,
+      -0.00022605225991815,
+      -0.0005189510328325989,
+      -0.00022605225991815,
+      0.11333261343654222,
+      -0.00010233990932988782,
+      -0.0005189510328325989,
+      -0.00010233990932988782,
+      0.10047152113105431
+    ],
+    "tensor_origin_kg_m2": [
+      0.045823271394474605,
+      0.0005589447583806804,
+      -0.0005258492443407562,
+      0.0005589447583806804,
+      0.11336131797663397,
+      9.867952826647365e-05,
+      -0.0005258492443407562,
+      9.867952826647365e-05,
+      0.1233739043710442
+    ],
+    "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+  },
+  "features": [
+    {
+      "name": "收藏",
+      "type": "FavoriteFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "历史记录",
+      "type": "HistoryFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "选择集",
+      "type": "SelectionSetFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "传感器",
+      "type": "SensorFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "设计活页夹",
+      "type": "DocsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释",
+      "type": "NotesAreaFtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释区域1",
+      "type": "AnnotationViewFeat",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Notes1___EndTag___",
+      "type": "FtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "标注",
+      "type": "InkMarkupFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "光源与相机",
+      "type": "EnvFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "环境光源",
+      "type": "AmbientLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 1",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 2",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 3",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 4",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "备注",
+      "type": "CommentsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "方程式",
+      "type": "EqnFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "前视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "上视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "右视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "原点",
+      "type": "OriginProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "01_SideFrame_Left-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "01_SideFrame_Right-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "01_T1_FixedCrossbeam-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "01_T2_CenterCrossbeam-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "01_T3_TensionCrossbeam-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF_Crossbeam_M4_Screws-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "02_POM_Deck-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "03_ClosedBelt-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "04_Roller_Fixed-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "04_Roller_Tension-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "05_Shaft_-275-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "05_Shaft_275-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "06_ClosedSlider_-87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "06_ClosedSlider_87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "10_M5_Adjuster_-87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "10_M5_Adjuster_87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "11_M5_CaptiveNut_-87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "11_M5_CaptiveNut_87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "12_OuterRaceRetainer_-275_+1-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "12_OuterRaceRetainer_-275_-1-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "12_OuterRaceRetainer_275_+1-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "12_OuterRaceRetainer_275_-1-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF608_-275_-87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF608_-275_87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF608_275_-87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF608_275_87.5-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF_AdjusterWashers-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF_Four_M6_Fasteners-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF_HEDR5420_ES214-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "REF_RetainingClips-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "08_Nano_USB_C-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "08_Service_Lid-1",
+      "type": "Reference",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "配合",
+      "type": "MateGroup",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合1",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合2",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合3",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合4",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合5",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合6",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合7",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合8",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合9",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合10",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合11",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合12",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合13",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合14",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合15",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合16",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合17",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合18",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合19",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合20",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合21",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合22",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合23",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合24",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合25",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合26",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合27",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合28",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合29",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合30",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合31",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合32",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合33",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合34",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合35",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合36",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合37",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合38",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合39",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合40",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合41",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合42",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合43",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合44",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合45",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合46",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合47",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合48",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合49",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合50",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合51",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合52",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合53",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合54",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合55",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合56",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合57",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合58",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合59",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合60",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合61",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合62",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合63",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合64",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合65",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合66",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合67",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合68",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合69",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合70",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合71",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合72",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合73",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合74",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合75",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合76",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合77",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合78",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合79",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合80",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合81",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合82",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合83",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合84",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合85",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合86",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合87",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合88",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合89",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合90",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合91",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合92",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "重合93",
+      "type": "MateCoincident",
+      "error": 0,
+      "warning": false
+    }
+  ]
+}

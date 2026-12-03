@@ -1,0 +1,1115 @@
+{
+  "rebuild": true,
+  "bodies": 1,
+  "bounds_m": [
+    [
+      -0.327,
+      0.0,
+      -0.12,
+      0.327,
+      0.201,
+      -0.06
+    ]
+  ],
+  "mass": {
+    "mass_kg": 1.0942429470846042,
+    "volume_m3": 0.0010942429470846041,
+    "density_kg_m3": 1000.0000000000001,
+    "cg_m": [
+      -0.008704510148653678,
+      0.08774016177926983,
+      -0.08528625401206684
+    ],
+    "inertia_cg_kg_m2": [
+      0.0024260915363307424,
+      0.00021169417367897846,
+      2.5448081741220015e-05,
+      0.00021169417367897846,
+      0.03037579729528846,
+      0.00013292225553521967,
+      2.5448081741220015e-05,
+      0.00013292225553521967,
+      0.03271559901798708
+    ],
+    "inertia_origin_kg_m2": [
+      0.018809185696822245,
+      -0.0006240176042894111,
+      0.00083778675916463,
+      -0.0006240176042894111,
+      0.03841795073884643,
+      -0.00805533024339628,
+      0.00083778675916463,
+      -0.00805533024339628,
+      0.04122235802166998
+    ],
+    "tensor_cg_kg_m2": [
+      0.0024260915363307424,
+      -0.00021169417367897846,
+      -2.5448081741220015e-05,
+      -0.00021169417367897846,
+      0.03037579729528846,
+      -0.00013292225553521967,
+      -2.5448081741220015e-05,
+      -0.00013292225553521967,
+      0.03271559901798708
+    ],
+    "tensor_origin_kg_m2": [
+      0.018809185696822245,
+      0.0006240176042894111,
+      -0.00083778675916463,
+      0.0006240176042894111,
+      0.03841795073884643,
+      0.00805533024339628,
+      -0.00083778675916463,
+      0.00805533024339628,
+      0.04122235802166998
+    ],
+    "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+  },
+  "features": [
+    {
+      "name": "收藏",
+      "type": "FavoriteFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "历史记录",
+      "type": "HistoryFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "选择集",
+      "type": "SelectionSetFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "传感器",
+      "type": "SensorFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "设计活页夹",
+      "type": "DocsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释",
+      "type": "NotesAreaFtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释区域1",
+      "type": "AnnotationViewFeat",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "注释1___EndTag___",
+      "type": "FtrFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "标注",
+      "type": "InkMarkupFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "光源与相机",
+      "type": "EnvFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "环境光源",
+      "type": "AmbientLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 1",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 2",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 3",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "线光源 4",
+      "type": "DirectionLight",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "实体",
+      "type": "SolidBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "曲面实体",
+      "type": "SurfaceBodyFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "备注",
+      "type": "CommentsFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "方程式",
+      "type": "EqnFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "材质 <未指定>",
+      "type": "MaterialFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "前视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "上视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "右视基准面",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "原点",
+      "type": "OriginProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tables",
+      "type": "ConfigTableFolder",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Configuration Table",
+      "type": "NativeConfigurationTableFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图1",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ContinuousRail_-96",
+      "type": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图2",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ContinuousRail_78",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图3",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "LowCrossTie_-300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图4",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "LowCrossTie_0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图5",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "LowCrossTie_300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图6",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ChamferedFoot_-1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图7",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ChamferedFoot_-1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图8",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ChamferedFoot_1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图9",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ChamferedFoot_1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图10",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Leg_-1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图11",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Gusset_-1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图12",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Leg_-1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图13",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Gusset_-1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图14",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Leg_1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图15",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Gusset_1_-1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图16",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Leg_1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图17",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Gusset_1_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图18",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "DeckLedge_-78",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图19",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "DeckLedge_68",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图20",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "IntegratedFixedBearingBoss_-96",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图21",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "IntegratedFixedBearingBoss_78",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图22",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "IntegralEncoderSideMount",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图23",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "TensionSlidingPockets_10mmTravel",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图24",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "FixedBearingShaftPassage_D12",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图25",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "FixedBearingSeat_NegZ",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图26",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "FixedBearingSeat_PosZ",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图27",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "EncoderDirectMount_46mmPitch",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图28",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Four_M6_20x8_Slots_OnePerLeg",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图29",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "DeckFixingHoles",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图30",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "TensionBlockLockSlots_10mm",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图31",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Two_M5_PullScrew_EndWallHoles",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图32",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M03_EndWall20_-96",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图33",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M03_EndWall20_78",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M03_R3_EndWallRoot",
+      "type": "Fillet",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图34",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M03_Extended_M5_Clearance",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M01_C1_ExposedTopRails",
+      "type": "Chamfer",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图35",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M07_TrimEncoderPlate_1",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图36",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M07_TrimEncoderPlate_2",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图37",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M07_TrimEncoderPlate_3",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M01_C1_FixedEndTopEdges",
+      "type": "Chamfer",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "BearingCenterHeight",
+      "type": "RefPlane",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图38",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "OuterRace_Retainer_Groove_22_-1",
+      "type": "RevCut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图39",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "OuterRace_Retainer_Groove_22_+1",
+      "type": "RevCut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图40",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Positioning_Outer_Race_Groove",
+      "type": "RevCut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图41",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Separate_Side_And_Expose_Three_Lands",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图42",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Crossbeam_Landing_Shelves",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图43",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Clamp_Hole_-300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图44",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Clamp_Hole_0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图45",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Clamp_Hole_300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图46",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Flush_Crossbeam_Lands_Y34",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图47",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Crossbeam_Raised_Seat_-300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图48",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Through_Clearance_Raised_-300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图49",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Crossbeam_Raised_Seat_0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图50",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Through_Clearance_Raised_0",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图51",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Crossbeam_Raised_Seat_300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图52",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M4_Through_Clearance_Raised_300",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图53",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M01_Integral_Trapezoid_Guard_R8",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图54",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Integral_65x30x16_Enclosure",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图55",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Side_Service_Rebate",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图56",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Side_Access_Pcb_Cavity",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图57",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_USB_C_Opening_MinusX",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图58",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Encoder_Wire_Inlet",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图59",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_PCB_Support_-212",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图60",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_PCB_Support_-177",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图61",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Lid_Screw_Boss_-213",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图62",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_M2_Pilot_-213",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图63",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Lid_Screw_Boss_-162",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图64",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_M2_Pilot_-162",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图65",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Upright_Outer_Flush_Enclosure",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图66",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Inboard_Open_Cavity",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图67",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Upper_And_Lower_Lid_Rails",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图68",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_PosX_Lid_Entry",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图69",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_PosX_USB_C_Window",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图70",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_NegX_Encoder_Inlet",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "草图71",
+      "type": "ProfileFeature",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_Round_Encoder_Wire_Hole_D3p2",
+      "type": "ICE",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "M08_USB_C_External_Rim_C0p5",
+      "type": "Chamfer",
+      "error": 0,
+      "warning": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "sha256": "380A2DFA6479F67D516560EB32ED24297DED7C90580B05E6EC07CF86B4B768C9",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_01_IntegratedBase.SLDPRT"
+  },
+  {
+    "sha256": "FC5B559702B139B21410103C34275FF8D107C0483F5B01B23211771EE594D194",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_02_POM_Deck.SLDPRT"
+  },
+  {
+    "sha256": "C0E39880A1403C508BE279491FC0DFE3D20525A94892FA08F0E21D97A83101E0",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_03_ClosedBelt.SLDPRT"
+  },
+  {
+    "sha256": "319DB403FF5B41FADA1E055AF66F09262DF234BABC25B83DEFB082B184592AC3",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_04_Roller_Fixed.SLDPRT"
+  },
+  {
+    "sha256": "312A39952287E3823AF0EDF282FC52E00938948AB6CD600B6B5EB3FB94A14A7D",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_04_Roller_Tension.SLDPRT"
+  },
+  {
+    "sha256": "0B1498BF98B56AF86CE0BC80AD8FC9E295835FF77A9016E199291B3FFB609FEB",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_05_Shaft_-275.SLDPRT"
+  },
+  {
+    "sha256": "0B8BAA719A9BA75B213E1270E3650004E753270F8319F362906AEF458EBA2CB4",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_05_Shaft_275.SLDPRT"
+  },
+  {
+    "sha256": "82C320C1059927DE669E0E102C4ECB882F1F0A66F107E40767CB82E8D4A908BA",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_06_ClosedSlider_-87.5.SLDPRT"
+  },
+  {
+    "sha256": "84C2CC7501243BB08FAA16B9BC5FDE5DE7E4D6AFA3343C7EC6CD13F7F81184A1",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_06_ClosedSlider_87.5.SLDPRT"
+  },
+  {
+    "sha256": "BF009D2B9DE7F0C3B936A14925DA11A41F4E94ABD0F54DE11411C6A5EC64C76B",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_10_M5_Adjuster_-87.5.SLDPRT"
+  },
+  {
+    "sha256": "C3D6875EDF33ED3A67817121DCC25473A6AECCBAC1EAC49CDD1D5D4E5C81C4B6",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_10_M5_Adjuster_87.5.SLDPRT"
+  },
+  {
+    "sha256": "E0989E51C2AF5502231B7D030DFD3EB6A7AC09DFA9B9EA0B4369D63C428BC40F",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_11_M5_CaptiveNut_-87.5.SLDPRT"
+  },
+  {
+    "sha256": "EB49A782AC53CDF59CA0C6AF651FA70C85677B4D92DD52B3B42C56ADFF5A10EA",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_11_M5_CaptiveNut_87.5.SLDPRT"
+  },
+  {
+    "sha256": "387CE02C227B66329761132B8DF7B5F367DD24147F5E023EA9D726D38D34F16E",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF_AdjusterWashers.SLDPRT"
+  },
+  {
+    "sha256": "03E3085B72D7F0EAA2F2C412D4DD1DC59704161491C41F098394CBE63932FBD4",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF_Four_M6_Fasteners.SLDPRT"
+  },
+  {
+    "sha256": "E1C1C3E967AB529C5D2627F3DCD01B09D0C106BFD3B3F0DBC9299C8EA5CFB5F4",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF_HEDR5420_ES214.SLDPRT"
+  },
+  {
+    "sha256": "75AE467221EEA4375F1621043BA8136BC8F93EB3398AA5DFAF05A17E04B43B9E",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF_RetainingClips.SLDPRT"
+  },
+  {
+    "sha256": "EC8126473D8206C7D7CE7537EED3863F22F6B91EF8EE0A56A0AD996C05AF4687",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF608_-275_-87.5.SLDPRT"
+  },
+  {
+    "sha256": "46C81815550A37B5BBA6B1833D796633AD82E2F2532D3AC693B50C214D5588DD",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF608_-275_87.5.SLDPRT"
+  },
+  {
+    "sha256": "023EC494ABEEF7734CBBFC7BBED320E67D4A2477AF10C2374EC2F6541866D6D7",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF608_275_-87.5.SLDPRT"
+  },
+  {
+    "sha256": "22FC636E32FD221CC84FE0E9486D7400F599847E38C302C16E5009D708298936",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\parts\\R2_REF608_275_87.5.SLDPRT"
+  },
+  {
+    "sha256": "7D2B7DD536E77AFA6DC15C8AD22AE7CFCAFEB24A97A694A780DF9563BF24A9D7",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\机械设计\\output\\treadmill\\solidworks-R2\\deliverable\\TM-120-500_R2.SLDASM"
+  }
+]

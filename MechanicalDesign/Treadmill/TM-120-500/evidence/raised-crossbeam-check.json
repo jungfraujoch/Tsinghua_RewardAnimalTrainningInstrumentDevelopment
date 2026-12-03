@@ -1,0 +1,52 @@
+{
+  "nominal_base_lwh_mm": [
+    654,
+    240,
+    100
+  ],
+  "unchanged_overall_geometry_extents_mm": [
+    [
+      -327.0,
+      331.2
+    ],
+    [
+      -8.0,
+      101.0
+    ],
+    [
+      -120.0,
+      120.0
+    ]
+  ],
+  "unchanged_non_base_parts": 24,
+  "beam_bottom_and_side_rail_lower_edge_y_mm": 34,
+  "beam_top_y_mm": 46,
+  "seat_y_mm": 40,
+  "heads_top_y_mm": 49,
+  "head_count": 6,
+  "head_envelope_diameter_mm": 7,
+  "belt_return_min_y_mm": 59,
+  "head_to_belt_return_vertical_mm": 10,
+  "components": 30,
+  "static_interferences": 0,
+  "vertical_tool_access": "Middle crossbeam screws are beneath deck and side support lip; direct top drive is obstructed.",
+  "assembly_access": "Preassemble frame before belt and deck. Use a compact offset driver from inside.",
+  "tool_working_pose": {
+    "six_screw_working_poses_checked": true,
+    "frame_only_static_collisions": [],
+    "collisions_with_installed_nonframe_parts": [],
+    "probe": {
+      "bit_cross_section_mm": [
+        6,
+        6
+      ],
+      "tip_y_mm": 49,
+      "handle_y_mm": [
+        60,
+        66
+      ],
+      "handle_runs_toward_inboard_z_mm": 15
+    },
+    "scope": "SolidWorks static probe at engagement pose; no entry or turning sweep; before-belt assembly workflow"
+  }
+}

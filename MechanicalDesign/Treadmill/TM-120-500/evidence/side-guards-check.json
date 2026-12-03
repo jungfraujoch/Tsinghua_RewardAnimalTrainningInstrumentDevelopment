@@ -1,0 +1,30 @@
+{
+  "guard_height_above_belt_mm": 100,
+  "belt_y_mm": 101,
+  "guard_top_y_mm": 201,
+  "guard_x_span_mm": [
+    -248.0,
+    248.0
+  ],
+  "guard_thickness_mm": 8,
+  "profile_radius_mm": 8,
+  "clear_width_between_guards_mm": 156,
+  "lateral_belt_clearance_each_side_mm": 13,
+  "unchanged_parts": 28,
+  "m03_first_nominal_m3_axis_x_mm": 260,
+  "m03_m3_axis_checks_x_mm": [
+    260.0,
+    270.0,
+    290.0,
+    300.0
+  ],
+  "m03_nominal_driver_diameter_mm": 10,
+  "guard_to_driver_x_clearance_mm": 7,
+  "slider_travel_mm": [
+    0,
+    10
+  ],
+  "m05_tool_scope_note": "M5 adjuster approached along +X from outside the end wall. Guard ends at X248, before the M03 slider/tool operating zone. Static and dimensional checks; no practical tool or assembly sweep.",
+  "components": 30,
+  "nominal_static_interferences": 0
+}

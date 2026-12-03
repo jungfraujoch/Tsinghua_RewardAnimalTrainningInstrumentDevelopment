@@ -1,0 +1,13 @@
+{
+  "reinstated_M08_frame_features": true,
+  "rebuilt_Nano_and_lid": true,
+  "components": 32,
+  "nominal_static_interferences": 0,
+  "checked_STEP": [
+    "flush Z=-96",
+    "sliding cover",
+    "round D3.2 inlet",
+    "C0.5 USB-C rim"
+  ],
+  "unchanged_native_parts": 29
+}

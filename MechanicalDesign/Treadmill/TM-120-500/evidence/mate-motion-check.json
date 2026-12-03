@@ -1,0 +1,28 @@
+{
+  "component": "01_SideFrame_Right-1",
+  "requested_translation_m": [
+    0.001,
+    0,
+    0
+  ],
+  "solver_return": true,
+  "actual_transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "result": "fully constrained deck retained its datum pose"
+}

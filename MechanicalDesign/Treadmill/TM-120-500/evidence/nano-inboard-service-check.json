@@ -1,0 +1,31 @@
+{
+  "covers_position": "inboard",
+  "cover_insertion": "from +X toward -X",
+  "cover_withdrawal_mm": 64,
+  "USB_port_direction": "+X",
+  "USB_plug_candidate_envelope_mm": [
+    40,
+    12,
+    10
+  ],
+  "nominal_probe_interferences": 0,
+  "scope": "Straight assembly envelopes from the cover exit and connector end face. Actual plug radius, guide fit, cable bends and silicone require physical validation.",
+  "components": 33,
+  "housing_xzy_mm": [
+    65,
+    16,
+    30
+  ],
+  "exterior_flush_z_mm": -96,
+  "board_x_y_mm": [
+    45,
+    18
+  ],
+  "cover_slide_end_x_mm": -91.2,
+  "center_crossbeam_first_x_mm": -6,
+  "cover_exit_to_center_crossbeam_nominal_x_gap_mm": 85.2,
+  "cover_to_belt_return_nominal_y_gap_mm": 26.9,
+  "cover_clearance_in_vertical_slot_mm_each": 0.2,
+  "encoder_entry_direction": "-X",
+  "native_non_M08_parts_unchanged": 29
+}

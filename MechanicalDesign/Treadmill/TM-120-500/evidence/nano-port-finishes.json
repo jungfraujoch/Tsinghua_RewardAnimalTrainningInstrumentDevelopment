@@ -1,0 +1,16 @@
+{
+  "wire_hole_diameter_mm": 3.2,
+  "wire_hole_center_yz_mm": [
+    18.2,
+    -89.0
+  ],
+  "usb_external_chamfer_mm": 0.5,
+  "usb_direction": "+X",
+  "removed": [
+    "separate cable clip",
+    "solid USB-C socket envelope"
+  ],
+  "nonmodified_native_parts": 30,
+  "components": 32,
+  "nominal_static_interferences": 0
+}

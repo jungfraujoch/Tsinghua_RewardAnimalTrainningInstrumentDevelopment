@@ -1,0 +1,13 @@
+{
+  "native_files_unchanged": 22,
+  "assembly_parts": 21,
+  "source_inputs": 9,
+  "references_internal": true,
+  "freeze_rows": 27,
+  "product_status": "candidate_pending_user_confirmation",
+  "zip_test": "passed",
+  "deleted_files": 277,
+  "deleted_bytes": 106449839.0,
+  "archive_sha256": "71313971f5e914744353745c617c6281db33bd3675017efdc52fd6309ed5d2ac",
+  "validation": "File hashes, recorded live reference paths, Python AST and archive integrity; no CAD rebuild or physical test this turn"
+}

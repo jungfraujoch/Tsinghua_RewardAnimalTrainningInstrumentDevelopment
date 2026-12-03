@@ -1,0 +1,41 @@
+{
+  "step_grooves": [
+    {
+      "center_x_mm": -275,
+      "center_y_mm": 80,
+      "z_range_mm": [
+        90.94,
+        92.04
+      ],
+      "diameter_mm": 23
+    },
+    {
+      "center_x_mm": -275,
+      "center_y_mm": 80,
+      "z_range_mm": [
+        90.94,
+        92.04
+      ],
+      "diameter_mm": 23
+    },
+    {
+      "center_x_mm": 275,
+      "center_y_mm": 80,
+      "z_range_mm": [
+        90.94,
+        92.04
+      ],
+      "diameter_mm": 23
+    },
+    {
+      "center_x_mm": 275,
+      "center_y_mm": 80,
+      "z_range_mm": [
+        90.94,
+        92.04
+      ],
+      "diameter_mm": 23
+    }
+  ],
+  "scope": "CAD geometry and nominal static interference; no hardware pull test"
+}

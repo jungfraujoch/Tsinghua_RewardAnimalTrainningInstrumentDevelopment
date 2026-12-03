@@ -1,0 +1,1132 @@
+{
+  "count": 87,
+  "mates": [
+    {
+      "component": "01_SideFrame_Right-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_SideFrame_Right-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_SideFrame_Right-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T1_FixedCrossbeam-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T1_FixedCrossbeam-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T1_FixedCrossbeam-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T2_CenterCrossbeam-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T2_CenterCrossbeam-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T2_CenterCrossbeam-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T3_TensionCrossbeam-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T3_TensionCrossbeam-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "01_T3_TensionCrossbeam-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Crossbeam_M4_Screws-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Crossbeam_M4_Screws-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Crossbeam_M4_Screws-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "02_POM_Deck-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "02_POM_Deck-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "02_POM_Deck-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "03_ClosedBelt-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "03_ClosedBelt-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "03_ClosedBelt-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Fixed-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Fixed-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Fixed-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Tension-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Tension-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "04_Roller_Tension-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_-275-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_-275-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_-275-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_275-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_275-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "05_Shaft_275-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_-87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_-87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_-87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "06_ClosedSlider_87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_-87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_-87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_-87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "10_M5_Adjuster_87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_-87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_-87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_-87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "11_M5_CaptiveNut_87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_+1-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_+1-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_+1-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_-1-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_-1-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_-275_-1-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_+1-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_+1-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_+1-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_-1-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_-1-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "12_OuterRaceRetainer_275_-1-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_-87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_-87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_-87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_-275_87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_-87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_-87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_-87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_87.5-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_87.5-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF608_275_87.5-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_AdjusterWashers-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_AdjusterWashers-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_AdjusterWashers-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Four_M6_Fasteners-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Four_M6_Fasteners-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_Four_M6_Fasteners-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_HEDR5420_ES214-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_HEDR5420_ES214-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_HEDR5420_ES214-1",
+      "plane": "右视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_RetainingClips-1",
+      "plane": "前视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_RetainingClips-1",
+      "plane": "上视基准面",
+      "result": "created"
+    },
+    {
+      "component": "REF_RetainingClips-1",
+      "plane": "右视基准面",
+      "result": "created"
+    }
+  ],
+  "components": [
+    {
+      "name": "01_SideFrame_Left-1",
+      "fixed": true,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "01_SideFrame_Right-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "01_T1_FixedCrossbeam-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "01_T2_CenterCrossbeam-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "01_T3_TensionCrossbeam-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF_Crossbeam_M4_Screws-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "02_POM_Deck-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "03_ClosedBelt-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "04_Roller_Fixed-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "04_Roller_Tension-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "05_Shaft_-275-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "05_Shaft_275-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "06_ClosedSlider_-87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "06_ClosedSlider_87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "10_M5_Adjuster_-87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "10_M5_Adjuster_87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "11_M5_CaptiveNut_-87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "11_M5_CaptiveNut_87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "12_OuterRaceRetainer_-275_+1-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "12_OuterRaceRetainer_-275_-1-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "12_OuterRaceRetainer_275_+1-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "12_OuterRaceRetainer_275_-1-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF608_-275_-87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF608_-275_87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF608_275_-87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF608_275_87.5-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF_AdjusterWashers-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF_Four_M6_Fasteners-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF_HEDR5420_ES214-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REF_RetainingClips-1",
+      "fixed": false,
+      "status": 3,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

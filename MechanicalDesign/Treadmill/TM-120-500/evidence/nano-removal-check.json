@@ -1,0 +1,11 @@
+{
+  "active_M08_geometry": false,
+  "removed_components": [
+    "08_Nano_USB_C.SLDPRT",
+    "08_Service_Lid.SLDPRT"
+  ],
+  "unchanged_native_parts": 29,
+  "components": 30,
+  "nominal_static_interferences": 0,
+  "encoder_retained": true
+}
