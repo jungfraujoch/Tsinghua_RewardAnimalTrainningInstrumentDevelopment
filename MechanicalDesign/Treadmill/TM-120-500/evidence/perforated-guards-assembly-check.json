@@ -1,0 +1,422 @@
+{
+  "static_interferences": 0,
+  "components": 32,
+  "guard": {
+    "wall_mm": 4,
+    "top_chamfer_mm": 0.5,
+    "windows_per_side": 12,
+    "window_total_length_mm": 66,
+    "window_height_mm": 12
+  },
+  "deck_width_mm": 151,
+  "nominal_gap_each_side_mm": 0.5,
+  "simulation_scope": "Rigid-body CAD poses in staged assembly sequence. Belt elastic deformation, circlip spreading and hand tool access not simulated.",
+  "checks": {
+    "sliders": [
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          18
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          15
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          12
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          9
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          6
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          3
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          2.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          1.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ],
+    "rollers": [
+      {
+        "offset_mm": [
+          0,
+          152,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          120,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          90,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          60,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          35,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          20,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          10,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          2,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ],
+    "shafts": [
+      {
+        "offset_mm": [
+          0,
+          0,
+          215
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          200
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          180
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          160
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          140
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          120
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          100
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          80
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          60
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          40
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          20
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          10
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          5
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          2
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ],
+    "bearings": [
+      {
+        "offset_mm": [
+          0,
+          0,
+          25
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          15
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          10
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          7
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          5
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          3
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          1
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ],
+    "travel": [
+      {
+        "offset_mm": 0,
+        "hits": []
+      },
+      {
+        "offset_mm": 1,
+        "hits": []
+      },
+      {
+        "offset_mm": 2,
+        "hits": []
+      },
+      {
+        "offset_mm": 3,
+        "hits": []
+      },
+      {
+        "offset_mm": 4,
+        "hits": []
+      },
+      {
+        "offset_mm": 5,
+        "hits": []
+      },
+      {
+        "offset_mm": 6,
+        "hits": []
+      },
+      {
+        "offset_mm": 7,
+        "hits": []
+      },
+      {
+        "offset_mm": 8,
+        "hits": []
+      },
+      {
+        "offset_mm": 9,
+        "hits": []
+      },
+      {
+        "offset_mm": 10,
+        "hits": []
+      }
+    ]
+  }
+}

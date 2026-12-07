@@ -1,0 +1,197 @@
+{
+  "assembly": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\Treadmill\\TM-120-500\\TM-120-500.SLDASM",
+  "components": 32,
+  "static_interferences": 0,
+  "guide": {
+    "axis": "X",
+    "key_width_mm": 7,
+    "groove_width_mm": 7.6,
+    "key_projection_mm": 3,
+    "cover_clearance_top_y_mm": 104
+  },
+  "retained_adjuster": "M5",
+  "m3_and_top_access": "suppressed",
+  "checks": {
+    "installation": [
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          18
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          15
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          12
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          9
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          6
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          3
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          3.4,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          2.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          1.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0.5,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ],
+    "travel": [
+      {
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          1,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          2,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          3,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          4,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          5,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          6,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          7,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          8,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          9,
+          0,
+          0
+        ],
+        "hits": []
+      },
+      {
+        "offset_mm": [
+          10,
+          0,
+          0
+        ],
+        "hits": []
+      }
+    ]
+  },
+  "scope": "CAD sampled rigid-body poses. Installation omits tension shaft, roller, adjuster, nut, bearings, retaining rings and belt. Travel omits rigid belt and combined shaft retaining rings. No load or vibration simulation."
+}

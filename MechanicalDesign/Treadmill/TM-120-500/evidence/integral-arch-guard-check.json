@@ -1,0 +1,125 @@
+{
+  "static": {
+    "status": "completed",
+    "skipped": false,
+    "count": 0,
+    "interferences": []
+  },
+  "slider_poses": [
+    {
+      "offset_mm": [
+        0,
+        3.4,
+        18
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        3.4,
+        12
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        3.4,
+        6
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        3.4,
+        3
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        3.4,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        2.5,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        1,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        2,
+        0,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        4,
+        0,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        6,
+        0,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        8,
+        0,
+        0
+      ],
+      "interferences": []
+    },
+    {
+      "offset_mm": [
+        10,
+        0,
+        0
+      ],
+      "interferences": []
+    }
+  ],
+  "components": 32,
+  "guard_mm": 4,
+  "slots_per_side": 8,
+  "slot_size_mm": [
+    100,
+    12
+  ],
+  "root_radius_mm": 2,
+  "upper_profile_corner_mm": 5,
+  "top_and_lower_edge_chamfer_mm": 0.5,
+  "scope": "Nominal final assembly and two bare slider motion paths. Rigid body pose sampling without shafts, belt or adjusters for isolated slider path."
+}

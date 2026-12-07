@@ -1,0 +1,55 @@
+{
+  "roller_center_distance_mm": 500,
+  "guard_end_x_mm": [
+    -270,
+    270
+  ],
+  "guard_height_above_belt_mm": 100,
+  "m3_driver_relief_diameter_mm": 10.5,
+  "components": 32,
+  "static_interference": {
+    "status": "completed",
+    "skipped": false,
+    "count": 0,
+    "interferences": []
+  },
+  "references_repointed": [
+    [
+      "01_SideFrame_Left.SLDPRT",
+      true
+    ],
+    [
+      "01_SideFrame_Right.SLDPRT",
+      true
+    ],
+    [
+      "01_T1_FixedCrossbeam.SLDPRT",
+      true
+    ],
+    [
+      "01_T3_TensionCrossbeam.SLDPRT",
+      true
+    ],
+    [
+      "02_POM_Deck.SLDPRT",
+      true
+    ],
+    [
+      "03_ClosedBelt.SLDPRT",
+      true
+    ],
+    [
+      "REF_Crossbeam_M4_Screws.SLDPRT",
+      true
+    ],
+    [
+      "REF_Four_M6_Fasteners.SLDPRT",
+      true
+    ],
+    [
+      "REF_RetainingClips.SLDPRT",
+      true
+    ]
+  ],
+  "path_scope": "Nominal CAD clearance checks; complete belt assembly order and dynamic loaded travel not validated."
+}
