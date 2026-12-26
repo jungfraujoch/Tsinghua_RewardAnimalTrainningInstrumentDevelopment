@@ -1,0 +1,40 @@
+from formal import *
+def run(n):
+ whole=n=='整机定版';source=dst(orig(n))
+ path=root/('TB_核查'+n+'.SLDASM')
+ cp(source,path,[])
+ assert sha(source)==sha(path)
+ d,w=open_owned(app,own,path,2)
+ assert Path(g(d,'GetPathName'))==path
+ assert g(d,'EditRebuild3')
+ doors=[next(c for c in d.GetComponents(True) if k in c.Name2) for k in ('左门扇','右门扇')]
+ details=[]
+ for c in d.GetComponents(False):
+  if g(c,'IsSuppressed'):continue
+  f=Path(g(c,'GetPathName'))
+  assert '双开柜门-R' not in str(f) and (f.exists() or 'VC~~' in str(f)),f
+  if f.parent==out and f.suffix=='.SLDPRT':
+   details.append([f.stem,values(c.GetBox(False,False))])
+ data(n+'位置',details)
+ poses=[]
+ angles=[(0,0),(0,1.693),(0,4),(0,90),(1.693,90),(4,90),(90,90),(1.693,1.693),(4,4),(45,45),(90,0)] if not whole else [(0,0),(0,4),(0,90),(4,4),(45,45),(90,90),(0,0)]
+ for l,r in angles:
+  move(d,doors,l,r)
+  if l==r==45:view(d,n+'打开',True)
+  z=get_interference_detection(d,detailed=True)
+  if not poses:ref=counts(z)
+  delta=counts(z)-ref
+  print(n,l,r,z['count'],list(delta)[:3])
+  poses.append([l,r,z['count'],sum(delta.values())])
+  assert z['count']==(84 if whole else 0) and not delta
+ move(d,doors,0,0)
+ data(n+'运动',poses)
+ report,_=run_review(d,str(root/'预览'),basename='核查'+n,views=('isometric','front'),expected_outputs=[str(source)])
+ print('review',report['evaluation']['status'])
+ assert Path(g(d,'GetPathName'))==path and path.parent==root and sha(source)==sha(path)
+ app.CloseDoc(g(d,'GetTitle'))
+ assert not app.GetOpenDocumentByName(str(path))
+app.CommandInProgress=True
+try:
+ for k in ['双开柜门','整机定版']:run(k)
+finally:app.CommandInProgress=False

@@ -1,0 +1,115 @@
+from R5B import *
+from sw_part import _ensure_sketch_selected
+import re
+base=root.parent
+out=base/'双开柜门';out.mkdir(exist_ok=True)
+def data(n,obj):(out/(n+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=1,default=str),'utf8')
+def clean(p):
+ s=re.sub(r'^TB_(R[245][BC]?_)?','',p.stem)
+ if p.stem=='TB_R2_M4x8':s='插销M4x8'
+ return s.replace('精切563','精切567').replace('精切378','精切380').replace('390x525','392x529')
+def dst(p):
+ return (base/'训练箱.SLDASM' if '整机定版' in p.name else out/(clean(p)+p.suffix if p.suffix=='.SLDASM' else '柜门_'+clean(p)+p.suffix))
+paths=set(Path(a) for a in read('R5C_整机定版引用') if '双开柜门-R' in a)
+paths.update([file('R5C_整机定版',True),file('R5C_双开柜门',True)])
+mapping={p:dst(p) for p in paths}
+assert len(set(mapping.values()))==len(paths)
+def orig(n):return next(p for p in paths if clean(p)==n)
+def finish(d,name):
+ p=dst(orig(name))
+ st=snapshot(d);print(name,st['bounds_m'])
+ assert st['bodies']==1 and st['rebuild']
+ g(d,'ViewZoomtofit2')
+ assert save_document(d,str(p))
+def file2(n):return dst(orig(n))
+def rails():
+ for L in (567,380):
+  name='精切'+str(L)
+  if file2(name).exists():continue
+  d=new()
+  v=[]
+  for i in range(4):
+   for x,y in [(-12.5,-12.5),(-3.2,-12.5),(-3.2,-10.8),(-5.15,-10.8),(-5.15,-6.2),(-3.05,-4.1),(3.05,-4.1),(5.15,-6.2),(5.15,-10.8),(3.2,-10.8),(3.2,-12.5)]:
+    for j in range(i):x,y=-y,x
+    v.append((x,y))
+  boss(d,[v,(0,0,2.6)],0,L)
+  if L==567:
+   for r,offset in [(.0033,0),(.0051,.0035)]:
+    with sketch(d,'Right Plane') as k:
+     for u in [-.0125,-.5545]:assert d.SketchManager.CreateCircleByRadius(u,0,0,r)
+    _ensure_sketch_selected(d,k)
+    assert d.FeatureManager.FeatureCut4(bool(offset),False,False,0,0,.018,.018,False,False,False,False,0.,0.,False,False,False,False,False,True,True,True,True,False,3 if offset else 0,offset,True,False)
+  else:
+   for off in [0.,.364]:
+    with sketch(d) as k:assert d.SketchManager.CreateCircleByRadius(0,0,0,.00301)
+    _ensure_sketch_selected(d,k)
+    assert d.FeatureManager.FeatureCut4(True,False,True,0,0,.016,0.,False,False,False,False,0.,0.,False,False,False,False,False,True,True,True,True,False,3 if off else 0,off,False,False)
+  d.MaterialPropertyValues=VARIANT(pythoncom.VT_ARRAY|pythoncom.VT_R8,material_values('silver'))
+  for face in model_faces(d):
+   sf=g(face,'GetSurface')
+   if g(sf,'IsCylinder'):print('cyl',g(sf,'CylinderParams'),g(face,'GetBox'))
+  finish(d,name)
+def materials():
+ for a,b in mapping.items():
+  if a.suffix=='.SLDPRT' and '精切' not in a.name and '390x525' not in a.name:
+   if not b.exists():shutil.copyfile(a,b)
+   assert sha(a)==sha(b)
+ rails()
+ p=file2('门板392x529_玻璃6')
+ if not p.exists():
+  d=new();boss(d,[rect(0,0,392,529)],0,6)
+  d.SetMaterialPropertyName2('','C:/Program Files/SOLIDWORKS Corp/SOLIDWORKS/lang/chinese-simplified/sldmaterials/solidworks materials.sldmat','玻璃')
+  d.MaterialPropertyValues=VARIANT(pythoncom.VT_ARRAY|pythoncom.VT_R8,material_values('#A0CEDE',transparency=.84))
+  assert g(d,'EditRebuild3') and snapshot(d)['mass']['density_kg_m3']>2000
+  finish(d,'门板392x529_玻璃6')
+def build(n):
+ p=orig(n);q=dst(p)
+ if q.exists():
+  assert (out/(n+'引用.json')).exists()
+  return
+ leaf='门扇' in n;left='左' in n;fixed=n=='固定五金';whole=n=='整机定版'
+ if leaf or fixed:refs=set(map(Path,read(('R5C_' if leaf else 'R5B_')+n+'引用')))
+ else:refs={orig(k) for k in ('左门扇','右门扇','固定五金')}|({a for a in paths if '玻璃6' in a.name and '门板' not in a.name} if whole else set())
+ print('copy',n,len(refs))
+ cp(p,q,[(a,mapping[a]) for a in refs])
+ d,w=open_owned(app,own,q,2)
+ assert Path(g(d,'GetPathName'))==q
+ if leaf or fixed:
+  for c in d.GetComponents(True):
+   t=component_transform(c);x,y,z=values(t[9:12]);a=Path(g(c,'GetPathName')).name
+   dx=dy=0
+   if fixed:
+    if x>400 and x<440:dx=2
+   else:
+    if left and x>214:dx=2
+    if not left and x<214:dx=-2
+    if '精切567' in a:dy=-2
+    elif '门板392' in a:dy=-2
+    elif any(h in a for h in ['精切380','端盖','背角板','M6x30','M5x8','T母M5']) and (y<80 or y>480):dy=-2 if y<80 else 2
+   if dx or dy:shift(d,c,[x+dx,y+dy,z],t[:9])
+ assert g(d,'EditRebuild3')
+ d.ForceRebuild3(False)
+ after=[g(c,'GetPathName') for c in d.GetComponents(False) if not g(c,'IsSuppressed')]
+ assert not any('双开柜门-R' in a for a in after)
+ if not leaf and not fixed:
+  expected=Counter(str(mapping.get(Path(a),a)) if '双开柜门-R' in a else a for a in read('R5C_'+n+'引用') if 'VC~~' not in a)
+  got=Counter(a for a in after if 'VC~~' not in a)
+  assert got==expected,(got-expected,expected-got)
+  scan(d,'新'+n)
+  doors=[next(c for c in d.GetComponents(True) if k in c.Name2) for k in ('左门扇','右门扇')]
+  for c,left in zip(doors,[True,False]):match(component_transform(c),*installed(left,0))
+ view(d,'新'+n,True)
+ st=snapshot(d)
+ assert st['rebuild'] and not [x for x in st['features'] if x['error']]
+ assert save_document(d)
+ rec=detect(d,'新'+n+'静态')
+ assert rec['count']==(84 if whole else 0)
+ data(n+'引用',after)
+ resources()
+if __name__=='__main__':
+ app.CommandInProgress=True
+ try:
+  data('设计输入',dict(source='852e46e R5C, preserve original',mm=True,hinge=6,center=3,end=2.2,door=[430,567],glass=[392,529,6],tolerance=None,checks='rebuild, references, interferences, preview',outputs=[b.name for b in mapping.values()]))
+  materials()
+  for k in ['左门扇','右门扇','固定五金','双开柜门','整机定版']:build(k)
+ finally:app.CommandInProgress=False

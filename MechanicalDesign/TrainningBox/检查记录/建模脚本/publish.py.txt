@@ -1,0 +1,32 @@
+from pathlib import Path
+import csv,json,hashlib,shutil,math
+from collections import Counter
+root=Path.cwd();base=root.parent;out=base/'双开柜门'
+def load(p):return json.loads(p.read_text('utf-8-sig'))
+def read(s):return load(out/(s+'.json'))
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+assert sha(base/'整机/整机.SLDASM')==load(root/'基准.json')['sha']
+a=(root/'R5C_BOM.csv').read_text('utf-8-sig')
+for old,new in [('563＋4根378','567＋4根380'),('3.764','3.788'),('横距32','横距28'),('须确认最远端仍能扣牢','装后调至28并确认扣牢'),('281.5','283.5'),('净距14','净距10'),('390x525','392x529'),('390×525','392×529'),('3.019','3.058'),('TB_R5_','柜门_'),('仅左门下端外侧，扣座装下横梁外侧','左门下端外侧，导轨底边距门框型材底端4 mm，扣座与滑舌中心均在柜中线向左14 mm')]:a=a.replace(old,new)
+(out/'采购BOM.csv').write_text(a,'utf-8-sig')
+for n in ['双开柜门','整机定版']:
+ pose=read(n+'运动')
+ assert all(x[2:]==[0 if n=='双开柜门' else 84,0] for x in pose)
+ assert load(root/'预览'/('核查'+n+'_review_report.json'))['evaluation']['status']=='pass'
+ refs=read(n+'引用')
+ assert not any('双开柜门-R' in r for r in refs)
+ for r in refs:
+  if 'VC~~' not in r:assert Path(r).is_relative_to(base) and Path(r).is_file(),r
+fig=read('双开柜门位置')
+assert sorted((b[0],b[3]) for f,b in fig if '精切567' in f)==[(-431.5,-406.5),(-26.5,-1.5),(1.5,26.5),(406.5,431.5)]
+assert {b[0] for f,b in fig if '银拉手' in f}=={-23,5}
+assert Counter((f,tuple(b)) for f,b in fig)==Counter((f,tuple(b)) for f,b in read('整机定版位置') if f in {k for k,t in fig})
+data={'units':'mm','poses_columns':['left_deg','right_deg','interferences','added_during_motion'],'door':read('双开柜门运动'),'machine':read('整机定版运动'),'closed_bounds':fig,'source_hash':sha(base/'整机/整机.SLDASM'),'files':{}}
+for f in list(out.glob('*.SLD*'))+[base/'训练箱.SLDASM']:
+ if f.name.startswith('~'):continue
+ data['files'][f.relative_to(base).as_posix()]=sha(f)
+assert len(data['files'])==len(read('设计输入')['outputs'])
+(out/'装配检查.json').write_text(json.dumps(data,ensure_ascii=False,indent=1),'utf8')
+for a,b in [('新双开柜门.png','双开柜门.png'),('整机定版打开.png','训练箱开门.png')]:shutil.copyfile(root/a,out/b)
+print(len(data['files']),data['door'],data['machine'])
+print('min clearance between handles',869-2*math.hypot(429.5,30.2))

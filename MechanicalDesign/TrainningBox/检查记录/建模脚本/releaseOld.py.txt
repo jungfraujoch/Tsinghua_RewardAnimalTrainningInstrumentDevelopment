@@ -1,0 +1,20 @@
+from sw_runtime import attach
+from sw_documents import open_document_report
+from pathlib import Path
+app,rev=attach(32)
+base=Path.cwd().parent
+dirs={base/('双开柜门-R'+str(i)) for i in range(1,6)}
+def old():
+ return [Path(r['path']) for r in open_document_report(app) if Path(r['path']).parent in dirs and Path(r['path']).name.startswith('TB_')]
+def key(p):
+ return 0 if '整机' in p.name else 1 if '双开' in p.name else 2 if p.suffix=='.SLDASM' else 3
+paths=old()
+print('old',len(paths))
+for p in sorted(paths,key=key):
+ d=app.GetOpenDocumentByName(str(p))
+ if not d:continue
+ assert Path(d.GetPathName)==p and p.parent in dirs and p.name.startswith('TB_')
+ title=d.GetTitle
+ assert Path(title).stem==p.stem
+ if d.Visible:app.CloseDoc(title)
+print('remaining',old())
