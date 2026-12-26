@@ -1,0 +1,30 @@
+{
+ "source": "9a3fc9c",
+ "units": "mm",
+ "sku": "683757278809/5062685063973",
+ "plate": [
+  40,
+  39,
+  4
+ ],
+ "holes": [
+  25,
+  25,
+  5.5,
+  10
+ ],
+ "pin": 4,
+ "assumed_axis": 4.5,
+ "assumed_radius": 4.25,
+ "assumed_countersink": 90,
+ "tolerance": null,
+ "material": "bright silver, grade unknown",
+ "outputs": [
+  "训练箱",
+  "双开柜门",
+  "固定五金",
+  "左门扇",
+  "右门扇"
+ ],
+ "checks": "rebuild, references, stationary and sampled interference; 1 side, 3 center; no assembly copies"
+}
