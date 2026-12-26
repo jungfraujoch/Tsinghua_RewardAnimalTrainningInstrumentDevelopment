@@ -1,0 +1,59 @@
+{
+ "status": "completed",
+ "skipped": false,
+ "count": 4,
+ "interferences": [
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-3",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.547397333262918e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.547397333262899e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.547397333262898e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-4",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.54739733326289e-08
+  }
+ ]
+}

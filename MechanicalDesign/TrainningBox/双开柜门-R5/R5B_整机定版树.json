@@ -1,0 +1,1496 @@
+{
+ "rebuild": true,
+ "bodies": 0,
+ "bounds_m": [],
+ "mass": {
+  "mass_kg": 95.4580481713289,
+  "volume_m3": 0.05198368145603732,
+  "density_kg_m3": 1836.3079623758065,
+  "cg_m": [
+   0.0370239378402078,
+   0.00172628981378215,
+   -0.0656834690845022
+  ],
+  "inertia_cg_kg_m2": [
+   20.438026443772056,
+   -1.0631006959258276,
+   -0.018124389355079477,
+   -1.0631006959258276,
+   27.26348749593889,
+   0.548263251118777,
+   -0.018124389355079477,
+   0.548263251118777,
+   19.414030171570083
+  ],
+  "inertia_origin_kg_m2": [
+   20.850147302124032,
+   -1.0569995857714198,
+   -0.2502650629596962,
+   -1.0569995857714198,
+   27.806175099051966,
+   0.5374393867870643,
+   -0.2502650629596962,
+   0.5374393867870643,
+   19.545165860907407
+  ],
+  "tensor_cg_kg_m2": [
+   20.438026443772056,
+   1.0631006959258276,
+   0.018124389355079477,
+   1.0631006959258276,
+   27.26348749593889,
+   -0.548263251118777,
+   0.018124389355079477,
+   -0.548263251118777,
+   19.414030171570083
+  ],
+  "tensor_origin_kg_m2": [
+   20.850147302124032,
+   1.0569995857714198,
+   0.2502650629596962,
+   1.0569995857714198,
+   27.806175099051966,
+   -0.5374393867870643,
+   0.2502650629596962,
+   -0.5374393867870643,
+   19.545165860907407
+  ],
+  "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+ },
+ "features": [
+  {
+   "name": "收藏",
+   "type": "FavoriteFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "历史记录",
+   "type": "HistoryFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "选择集",
+   "type": "SelectionSetFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "传感器",
+   "type": "SensorFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "设计活页夹",
+   "type": "DocsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注解",
+   "type": "DetailCabinet",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释",
+   "type": "NotesAreaFtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释区域",
+   "type": "AnnotationViewFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释1___EndTag___",
+   "type": "NotesAreaFtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "标注",
+   "type": "InkMarkupFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光源与相机",
+   "type": "EnvFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "环境光源",
+   "type": "AmbientLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 1",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 2",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 3",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 4",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "备注",
+   "type": "CommentsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "方程式",
+   "type": "EqnFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "前视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "上视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "右视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "原点",
+   "type": "OriginProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "组合曲线7",
+   "type": "CompositeCurve",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "组合曲线8",
+   "type": "CompositeCurve",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "组合曲线9",
+   "type": "CompositeCurve",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "组合曲线10",
+   "type": "CompositeCurve",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "组合曲线11",
+   "type": "CompositeCurve",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光学板-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "箱体-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "框宽高(997x798.5) 插销+带锁+双开门-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "INAD-12025 DC12V嘉立创FA（www.jlcfa.com）-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_背板_玻璃6-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_侧板_玻璃6-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_电气孔侧板_玻璃6-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "电气箱-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_顶板1-4_玻璃6-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_顶板1-4_玻璃6-2",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "DNAF嘉立创FA（www.jlcfa.com）-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "LC-ZHE31-244-24V嘉立创FA（www.jlcfa.com）-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "FX5-4AD-PT-ADP嘉立创FA（www.jlcfa.com）-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-5",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-6",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-5",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-6",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-7",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-7",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M8×20-8",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M8-8",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M6-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M6-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T41-20001型六角螺母C级M6-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-5",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-6",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-12",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-13",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_顶板1-4_玻璃6-5",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_顶板1-4_玻璃6-6",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "构造立方-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "合页1-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "合页2-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "600铝型材-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "600铝型材-2",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "600铝型材-3",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "600铝型材-4",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "875铝型材-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "675铝型材 -1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "875铝型材-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "675铝型材 -3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "构造立方-2",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "875铝型材-3",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "675铝型材 -4",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "构造立方-3",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "构造立方-4",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "875铝型材-4",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "675铝型材 -5",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "675铝型材 -7",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "425.4铝型材-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "425.4铝型材-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "PLATE_HPTLS5-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "显示器-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "钢化玻璃-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光栅-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "金属边框-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "3D打印1-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "3D打印1-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "3D打印2-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "3D打印2-3",
+   "type": "ReferencePattern",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "金属背板-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5B_固定五金-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5B_左门扇-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_右门扇-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "配合",
+   "type": "MateGroup",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合1",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合2",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合3",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合7",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称2",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合108",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心6",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行5",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合111",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合143",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行9",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离11",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合148",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离18",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心14",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心15",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心16",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心17",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合156",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心18",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合157",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心19",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合158",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心20",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合159",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心21",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心23",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合161",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心24",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心25",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合162",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合163",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合164",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合165",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合166",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心26",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心27",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心28",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心29",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合169",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合170",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心30",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合171",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心31",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合172",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心32",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合173",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离19",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度25",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称43",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离20",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合174",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心33",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行10",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行11",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行12",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行13",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行14",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行15",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合175",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合176",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合177",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合178",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合179",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合180",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合181",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合182",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合183",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合185",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合186",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合187",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合188",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合189",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合190",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合193",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合194",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度26",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合195",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合196",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度27",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合197",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度28",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合198",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称44",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称45",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度29",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称46",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称47",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度30",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称48",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称49",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度32",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称50",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称51",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度33",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合199",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度34",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度36",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度39",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度40",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合204",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "平行16",
+   "type": "MateParallel",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离21",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度43",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离22",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度49",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合222",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合223",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合224",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合225",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合226",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合227",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度50",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "宽度51",
+   "type": "MateWidth",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合231",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合232",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合233",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合234",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合235",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合236",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合237",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称53",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称54",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合239",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称55",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "对称56",
+   "type": "MateSymmetric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心34",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合240",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心35",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合241",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离23",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "距离24",
+   "type": "MateDistanceDim",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "镜向零部件1",
+   "type": "MirrorCompFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "镜向零部件2",
+   "type": "MirrorCompFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "镜向零部件3",
+   "type": "MirrorCompFeat",
+   "error": 0,
+   "warning": false
+  }
+ ]
+}

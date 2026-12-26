@@ -1,0 +1,257 @@
+{
+ "rebuild": true,
+ "bodies": 1,
+ "bounds_m": [
+  [
+   -0.007,
+   -0.007,
+   0.0,
+   0.007,
+   0.007,
+   0.01
+  ]
+ ],
+ "mass": {
+  "mass_kg": 0.0009738937226128358,
+  "volume_m3": 9.738937226128357e-07,
+  "density_kg_m3": 1000.0,
+  "cg_m": [
+   2.0323939485302705e-19,
+   1.0161041968523673e-35,
+   0.006741935483870969
+  ],
+  "inertia_cg_kg_m2": [
+   1.5394395162497916e-08,
+   -2.865505600013253e-41,
+   4.888184640159879e-25,
+   -2.865505600013253e-41,
+   1.5394395162497913e-08,
+   3.828781683895719e-41,
+   4.888184640159879e-25,
+   3.828781683895719e-41,
+   2.2729422848722153e-08
+  ],
+  "inertia_origin_kg_m2": [
+   5.966146248554817e-08,
+   -2.865505600013253e-41,
+   1.8232738286777253e-24,
+   -2.865505600013253e-41,
+   5.966146248554817e-08,
+   1.050044933733221e-40,
+   1.8232738286777253e-24,
+   1.050044933733221e-40,
+   2.2729422848722153e-08
+  ],
+  "tensor_cg_kg_m2": [
+   1.5394395162497916e-08,
+   2.865505600013253e-41,
+   -4.888184640159879e-25,
+   2.865505600013253e-41,
+   1.5394395162497913e-08,
+   -3.828781683895719e-41,
+   -4.888184640159879e-25,
+   -3.828781683895719e-41,
+   2.2729422848722153e-08
+  ],
+  "tensor_origin_kg_m2": [
+   5.966146248554817e-08,
+   2.865505600013253e-41,
+   -1.8232738286777253e-24,
+   2.865505600013253e-41,
+   5.966146248554817e-08,
+   -1.050044933733221e-40,
+   -1.8232738286777253e-24,
+   -1.050044933733221e-40,
+   2.2729422848722153e-08
+  ],
+  "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+ },
+ "features": [
+  {
+   "name": "收藏",
+   "type": "FavoriteFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "历史记录",
+   "type": "HistoryFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "选择集",
+   "type": "SelectionSetFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "传感器",
+   "type": "SensorFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "设计活页夹",
+   "type": "DocsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注解",
+   "type": "DetailCabinet",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释",
+   "type": "NotesAreaFtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释区域1",
+   "type": "AnnotationViewFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释1___EndTag___",
+   "type": "FtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "标注",
+   "type": "InkMarkupFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光源与相机",
+   "type": "EnvFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "环境光源",
+   "type": "AmbientLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 1",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 2",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 3",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 4",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "实体",
+   "type": "SolidBodyFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "曲面实体",
+   "type": "SurfaceBodyFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "备注",
+   "type": "CommentsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "方程式",
+   "type": "EqnFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "材质 <未指定>",
+   "type": "MaterialFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "前视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "上视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "右视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "原点",
+   "type": "OriginProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "Tables",
+   "type": "ConfigTableFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "Configuration Table",
+   "type": "NativeConfigurationTableFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "草图1",
+   "type": "ProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "凸台-拉伸1",
+   "type": "Extrusion",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "草图2",
+   "type": "ProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "凸台-拉伸2",
+   "type": "ICE",
+   "error": 0,
+   "warning": false
+  }
+ ]
+}

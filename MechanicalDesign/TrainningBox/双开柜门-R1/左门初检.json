@@ -1,0 +1,163 @@
+{
+ "status": "completed",
+ "skipped": false,
+ "count": 12,
+ "interferences": [
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-4",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.54739733326291e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.547397333262891e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.54739733326289e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_4847A动片90度-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A动片90度.SLDPRT"
+    },
+    {
+     "name": "TB_4847A轴套-3",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_4847A轴套.SLDPRT"
+    }
+   ],
+   "volume_m3": 7.54739733326288e-08
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-3",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.2499999999994911e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-4",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.2499999999994911e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.249999999999491e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.249999999999491e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.249999999999482e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-4",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.2499999999994816e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-3",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.2499999999994816e-11
+  },
+  {
+   "components": [
+    {
+     "name": "TB_精切563-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_精切563.SLDPRT"
+    },
+    {
+     "name": "TB_M6滑块-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R1\\TB_M6滑块.SLDPRT"
+    }
+   ],
+   "volume_m3": 1.2499999999994813e-11
+  }
+ ]
+}

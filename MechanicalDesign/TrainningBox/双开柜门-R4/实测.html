@@ -1,0 +1,28 @@
+<section style="padding:16px;background:#e7f3f2">
+<h3 style="margin:0">试配计算　上下两处分别输入实测值</h3>
+<p>单位 mm。滑舌位置从轨道端面量起，内缩为负。页面仅在本地运算，不改变装配体。</p>
+<div id="form" style="display:flex;gap:14px;flex-wrap:wrap">
+<label>裸框缝 <input type="number" value="6.2" step=".1"></label>
+<label>导轨退让 <input type="number" value="2" step=".1"></label>
+<label>扣座入口到孔心 <input type="number" value="10" step=".1"></label>
+<label>开门时舌端 <input type="number" value="0" step=".1"></label>
+<label>锁门时舌端 <input type="number" value="18" step=".1"></label>
+</div><p><b id="readout">退让 10.7 mm　扣入 7.3 mm</b></p>
+<button type="button" id="reset">恢复设计值</button>
+<style>#form input{width:5em;border:1px solid #91b0b2;padding:5px;background:white;color:#15334a}button{padding:5px 15px}</style>
+<script>
+const fields=Array.from(document.querySelectorAll('#form input')), out=document.querySelector('#readout');
+function calc(){
+ const nums=fields.map(x=>x.valueAsNumber)
+ if(!nums.every(Number.isFinite)){out.textContent='请填写全部实测尺寸';return}
+ const [gap,setback,entry,retracted,extended]=nums
+ const distance=gap+setback+12.5-entry
+ const free=distance-retracted, overlap=extended-distance
+ const ok=free>=2 && overlap>=5 && distance>0 && extended<=18 && retracted>=-18 && gap>0 && entry>0 && entry<20 && setback>=0
+ out.style.color=ok?'#096f60':'#a1341b'
+ out.textContent='退让 '+free.toFixed(2)+' mm　扣入 '+overlap.toFixed(2)+' mm　'+(ok?'达到本方案的两项试配目标':'请复核位置或输入值')
+}
+fields.forEach(x=>x.addEventListener('input',calc))
+document.querySelector('#reset').onclick=()=>{fields.forEach(x=>x.value=x.defaultValue);calc()}
+calc()
+</script></section>

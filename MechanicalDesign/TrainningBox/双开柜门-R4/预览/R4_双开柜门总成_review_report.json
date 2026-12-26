@@ -1,0 +1,154 @@
+{
+  "model": {
+    "title": "TB_R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210.SLDASM",
+    "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\\u53cc\u5f00\u67dc\u95e8-R4\\TB_R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210.SLDASM",
+    "type": 2,
+    "feature_count": 18,
+    "features": [
+      {
+        "name": "\u6536\u85cf",
+        "type": "FavoriteFolder"
+      },
+      {
+        "name": "\u5386\u53f2\u8bb0\u5f55",
+        "type": "HistoryFolder"
+      },
+      {
+        "name": "\u9009\u62e9\u96c6",
+        "type": "SelectionSetFolder"
+      },
+      {
+        "name": "\u4f20\u611f\u5668",
+        "type": "SensorFolder"
+      },
+      {
+        "name": "\u8bbe\u8ba1\u6d3b\u9875\u5939",
+        "type": "DocsFolder"
+      },
+      {
+        "name": "\u6ce8\u89e3",
+        "type": "DetailCabinet"
+      },
+      {
+        "name": "\u6807\u6ce8",
+        "type": "InkMarkupFolder"
+      },
+      {
+        "name": "\u5149\u6e90\u4e0e\u76f8\u673a",
+        "type": "EnvFolder"
+      },
+      {
+        "name": "\u5907\u6ce8",
+        "type": "CommentsFolder"
+      },
+      {
+        "name": "\u65b9\u7a0b\u5f0f",
+        "type": "EqnFolder"
+      },
+      {
+        "name": "\u524d\u89c6\u57fa\u51c6\u9762",
+        "type": "RefPlane"
+      },
+      {
+        "name": "\u4e0a\u89c6\u57fa\u51c6\u9762",
+        "type": "RefPlane"
+      },
+      {
+        "name": "\u53f3\u89c6\u57fa\u51c6\u9762",
+        "type": "RefPlane"
+      },
+      {
+        "name": "\u539f\u70b9",
+        "type": "OriginProfileFeature"
+      },
+      {
+        "name": "TB_R4_\u56fa\u5b9a\u4e94\u91d1-1",
+        "type": "Reference"
+      },
+      {
+        "name": "TB_R4_\u5de6\u95e8\u6247-1",
+        "type": "Reference"
+      },
+      {
+        "name": "TB_\u53f3\u95e8\u6247-1",
+        "type": "Reference"
+      },
+      {
+        "name": "\u914d\u5408",
+        "type": "MateGroup"
+      }
+    ]
+  },
+  "previews": [
+    {
+      "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\\u53cc\u5f00\u67dc\u95e8-R4\\\u9884\u89c8\\R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "mtime_ns": 1797948455312270300,
+      "ctime_ns": 1797948455269555600,
+      "file_id": [
+        469617374248203481,
+        844424930337567
+      ],
+      "sha256": "7951ae154ecfcc48e008f4a005af0e649877fb6fa19127b132bb5fe56ff9dba6",
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\\u53cc\u5f00\u67dc\u95e8-R4\\\u9884\u89c8\\R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "mtime_ns": 1797948455939475200,
+      "ctime_ns": 1797948455874997500,
+      "file_id": [
+        469617374248203481,
+        844424930337568
+      ],
+      "sha256": "4f83b1189f453072317e168cfe1018dfde11c2fad91ac811945e302988ebb0c0",
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\\u53cc\u5f00\u67dc\u95e8-R4\\TB_R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210.SLDASM",
+      "exists": true,
+      "size_bytes": 378179,
+      "mtime_ns": 1797948250770914100,
+      "ctime_ns": 1797948250433183400,
+      "file_id": [
+        469617374248203481,
+        844424930337541
+      ],
+      "sha256": "095d29dbd97ada930d1d7756b28c3d0e021fad2bc59e6950e0d762fdbb39fba6"
+    }
+  ],
+  "checks": {
+    "rebuild_succeeded": true,
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true
+  },
+  "review_notes": [
+    "A human or vision model must still check the previews for the main body, proportions, orientation, key parts, and overlap/floating-part issues.",
+    "If previews_not_blank is false, first check view zoom, whether the model is empty, and whether SaveBMP succeeded.",
+    "If expected_outputs_exist is false, first check the save/export paths and COM error codes."
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "scope": "delivery hygiene only; not engineering or manufacturing qualification",
+    "release_status": "pending_visual_review",
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "Rule-based scoring only catches obvious failures; whether the final geometry matches the user's intent still requires viewing the previews or screenshots."
+  },
+  "summary_path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\\u53cc\u5f00\u67dc\u95e8-R4\\\u9884\u89c8\\R4_\u53cc\u5f00\u67dc\u95e8\u603b\u6210_review_summary.md"
+}

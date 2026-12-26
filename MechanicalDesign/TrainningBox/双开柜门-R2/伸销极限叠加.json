@@ -1,0 +1,20 @@
+{
+ "status": "completed",
+ "skipped": false,
+ "count": 1,
+ "interferences": [
+  {
+   "components": [
+    {
+     "name": "TB_R2_自锁销及旋钮-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R2\\TB_R2_自锁销及旋钮.SLDPRT"
+    },
+    {
+     "name": "TB_R2_左门扇-1/TB_R2_自锁销及旋钮-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R2\\TB_R2_自锁销及旋钮.SLDPRT"
+    }
+   ],
+   "volume_m3": 8.706707269530989e-07
+  }
+ ]
+}

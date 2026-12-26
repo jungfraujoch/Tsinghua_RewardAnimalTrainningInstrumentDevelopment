@@ -1,0 +1,59 @@
+{
+ "status": "completed",
+ "skipped": false,
+ "count": 4,
+ "interferences": [
+  {
+   "components": [
+    {
+     "name": "TB_R4_滑舌-5",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_滑舌.SLDPRT"
+    },
+    {
+     "name": "TB_R4_左门扇-1/TB_R4_滑舌-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_滑舌.SLDPRT"
+    }
+   ],
+   "volume_m3": 3.118800000000015e-06
+  },
+  {
+   "components": [
+    {
+     "name": "TB_R4_滑舌-6",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_滑舌.SLDPRT"
+    },
+    {
+     "name": "TB_R4_左门扇-1/TB_R4_滑舌-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_滑舌.SLDPRT"
+    }
+   ],
+   "volume_m3": 3.1188000000000056e-06
+  },
+  {
+   "components": [
+    {
+     "name": "TB_R4_手拧钮-5",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_手拧钮.SLDPRT"
+    },
+    {
+     "name": "TB_R4_左门扇-1/TB_R4_手拧钮-1",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_手拧钮.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.235306828596015e-07
+  },
+  {
+   "components": [
+    {
+     "name": "TB_R4_手拧钮-6",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_手拧钮.SLDPRT"
+    },
+    {
+     "name": "TB_R4_左门扇-1/TB_R4_手拧钮-2",
+     "path": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\双开柜门-R4\\TB_R4_手拧钮.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.235306828595897e-07
+  }
+ ]
+}

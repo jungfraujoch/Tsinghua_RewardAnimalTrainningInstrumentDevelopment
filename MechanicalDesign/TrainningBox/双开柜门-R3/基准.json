@@ -1,0 +1,26 @@
+{
+ "source": "E:\\GuoLab Work\\Reward Instrument Development\\MechanicalDesign\\TrainningBox\\整机\\整机.SLDASM",
+ "sha": "a4c98168190ce9848716cde9761a12f527b5e807d66a56faedf00f9cb75034d4",
+ "units": "mm",
+ "width": 875,
+ "height": 575.4,
+ "door": [
+  428,
+  563,
+  25
+ ],
+ "gap": [
+  6,
+  7,
+  6
+ ],
+ "tolerance": 0.2,
+ "material": "Al/PMMA",
+ "check": "rebuild, mates, interference closed and opening; original read-only",
+ "unknown": {
+  "pinStroke": null,
+  "capThickness": null,
+  "handleScrews": null,
+  "hingeKnuckles": null
+ }
+}

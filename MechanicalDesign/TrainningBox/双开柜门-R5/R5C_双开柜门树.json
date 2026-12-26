@@ -1,0 +1,242 @@
+{
+ "rebuild": true,
+ "bodies": 0,
+ "bounds_m": [],
+ "mass": {
+  "mass_kg": 7.367328912579907,
+  "volume_m3": 0.0037860057125799077,
+  "density_kg_m3": 1945.9370830055007,
+  "cg_m": [
+   3.1444015465382385e-05,
+   -0.3502507603221978,
+   -0.3253405763093534
+  ],
+  "inertia_cg_kg_m2": [
+   0.19768828987118112,
+   -3.787935729211297e-06,
+   5.055050346020595e-05,
+   -3.787935729211297e-06,
+   0.6623370268560298,
+   -4.4045856489184076e-05,
+   5.055050346020595e-05,
+   -4.4045856489184076e-05,
+   0.46501550748446036
+  ],
+  "inertia_origin_kg_m2": [
+   1.8812856590087594,
+   -8.49264679583073e-05,
+   -2.4817375290509027e-05,
+   -8.49264679583073e-05,
+   1.4421429445834528,
+   0.8394688613092979,
+   -2.4817375290509027e-05,
+   0.8394688613092979,
+   1.3688069734631565
+  ],
+  "tensor_cg_kg_m2": [
+   0.19768828987118112,
+   3.787935729211297e-06,
+   -5.055050346020595e-05,
+   3.787935729211297e-06,
+   0.6623370268560298,
+   4.4045856489184076e-05,
+   -5.055050346020595e-05,
+   4.4045856489184076e-05,
+   0.46501550748446036
+  ],
+  "tensor_origin_kg_m2": [
+   1.8812856590087594,
+   8.49264679583073e-05,
+   2.4817375290509027e-05,
+   8.49264679583073e-05,
+   1.4421429445834528,
+   -0.8394688613092979,
+   2.4817375290509027e-05,
+   -0.8394688613092979,
+   1.3688069734631565
+  ],
+  "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+ },
+ "features": [
+  {
+   "name": "收藏",
+   "type": "FavoriteFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "历史记录",
+   "type": "HistoryFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "选择集",
+   "type": "SelectionSetFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "传感器",
+   "type": "SensorFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "设计活页夹",
+   "type": "DocsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注解",
+   "type": "DetailCabinet",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释",
+   "type": "NotesAreaFtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释区域1",
+   "type": "AnnotationViewFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "Notes1___EndTag___",
+   "type": "FtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "标注",
+   "type": "InkMarkupFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光源与相机",
+   "type": "EnvFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "环境光源",
+   "type": "AmbientLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 1",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 2",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 3",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 4",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "备注",
+   "type": "CommentsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "方程式",
+   "type": "EqnFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "前视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "上视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "右视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "原点",
+   "type": "OriginProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5B_固定五金-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5C_左门扇-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5C_右门扇-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "配合",
+   "type": "MateGroup",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心1",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合1",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "同心2",
+   "type": "MateConcentric",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "重合2",
+   "type": "MateCoincident",
+   "error": 0,
+   "warning": false
+  }
+ ]
+}

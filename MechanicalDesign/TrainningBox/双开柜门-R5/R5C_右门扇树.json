@@ -1,0 +1,638 @@
+{
+ "rebuild": true,
+ "bodies": 0,
+ "bounds_m": [],
+ "mass": {
+  "mass_kg": 3.662393205137842,
+  "volume_m3": 0.0018717316051378417,
+  "density_kg_m3": 1956.6871634184588,
+  "cg_m": [
+   0.2131721870917282,
+   0.2815677779460345,
+   -0.012338820675087186
+  ],
+  "inertia_cg_kg_m2": [
+   0.09795013491320434,
+   -4.9653106026248525e-05,
+   -0.00013454748956804233,
+   -4.9653106026248525e-05,
+   0.05780394301877454,
+   3.4074954017718763e-06,
+   -0.00013454748956804233,
+   3.4074954017718763e-06,
+   0.15558146815122512
+  ],
+  "inertia_origin_kg_m2": [
+   0.38886376943102063,
+   0.21977604653949448,
+   -0.009767716126575635,
+   0.21977604653949448,
+   0.22478939822954067,
+   -0.012720531423208248,
+   -0.009767716126575635,
+   -0.012720531423208248,
+   0.612365384817444
+  ],
+  "tensor_cg_kg_m2": [
+   0.09795013491320434,
+   4.9653106026248525e-05,
+   0.00013454748956804233,
+   4.9653106026248525e-05,
+   0.05780394301877454,
+   -3.4074954017718763e-06,
+   0.00013454748956804233,
+   -3.4074954017718763e-06,
+   0.15558146815122512
+  ],
+  "tensor_origin_kg_m2": [
+   0.38886376943102063,
+   -0.21977604653949448,
+   0.009767716126575635,
+   -0.21977604653949448,
+   0.22478939822954067,
+   0.012720531423208248,
+   0.009767716126575635,
+   0.012720531423208248,
+   0.612365384817444
+  ],
+  "inertia_convention": "inertia_* are raw SolidWorks positive products; tensor_* negate the off-diagonal terms"
+ },
+ "features": [
+  {
+   "name": "收藏",
+   "type": "FavoriteFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "历史记录",
+   "type": "HistoryFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "选择集",
+   "type": "SelectionSetFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "传感器",
+   "type": "SensorFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "设计活页夹",
+   "type": "DocsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注解",
+   "type": "DetailCabinet",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释",
+   "type": "NotesAreaFtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "注释区域1",
+   "type": "AnnotationViewFeat",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "Notes1___EndTag___",
+   "type": "FtrFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "标注",
+   "type": "InkMarkupFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "光源与相机",
+   "type": "EnvFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "环境光源",
+   "type": "AmbientLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 1",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 2",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 3",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "线光源 4",
+   "type": "DirectionLight",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "备注",
+   "type": "CommentsFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "方程式",
+   "type": "EqnFolder",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "前视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "上视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "右视基准面",
+   "type": "RefPlane",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "原点",
+   "type": "OriginProfileFeature",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_精切563-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x30-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x30-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_精切563-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x30-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x30-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_精切378-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_精切378-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_R5_门板390x525_玻璃6-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_背角板65-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_端盖2525-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_背角板65-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-5",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-5",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-6",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-6",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-7",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-7",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-8",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-8",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_端盖2525-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_背角板65-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-9",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-9",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-10",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-10",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-11",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-11",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-12",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-12",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_端盖2525-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_背角板65-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-13",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-13",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-14",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-14",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-15",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-15",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M5x8-16",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-16",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_端盖2525-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_银拉手90-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_拉手M5x14-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-17",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_拉手M5x14-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M5-18",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M4x8-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M4-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M4x8-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_T母M4-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_搭扣扣座-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A动片成品-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A轴套-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A轴套-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x10沉头-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6滑块-1",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x10沉头-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6滑块-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A动片成品-2",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A轴套-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_4847A轴套-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x10沉头-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6滑块-3",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6x10沉头-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "TB_M6滑块-4",
+   "type": "Reference",
+   "error": 0,
+   "warning": false
+  },
+  {
+   "name": "配合",
+   "type": "MateGroup",
+   "error": 0,
+   "warning": false
+  }
+ ]
+}
