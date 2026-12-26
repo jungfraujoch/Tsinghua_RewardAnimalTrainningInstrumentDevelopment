@@ -552,19 +552,6 @@
   {
    "components": [
     {
-     "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-6",
-     "path": "整机/GB／T70．1-2000内六角圆柱头螺钉M6×20.SLDPRT"
-    },
-    {
-     "name": "600铝型材-3",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    }
-   ],
-   "volume_m3": 9.579509997981826e-08
-  },
-  {
-   "components": [
-    {
      "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-5",
      "path": "整机/GB／T70．1-2000内六角圆柱头螺钉M6×20.SLDPRT"
     },
@@ -578,28 +565,15 @@
   {
    "components": [
     {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+     "name": "GB／T70．1-2000内六角圆柱头螺钉M6×20-6",
+     "path": "整机/GB／T70．1-2000内六角圆柱头螺钉M6×20.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-2",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 6.000000000000682e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
+     "name": "600铝型材-3",
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-4",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000682e-08
+   "volume_m3": 9.579509997981826e-08
   },
   {
    "components": [
@@ -608,11 +582,11 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-3",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-5",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000682e-08
+   "volume_m3": 6.300000000000518e-08
   },
   {
    "components": [
@@ -621,11 +595,37 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-1",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-1",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000682e-08
+   "volume_m3": 6.300000000000518e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-4",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 6.300000000000518e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-2",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 6.30000000000044e-08
   },
   {
    "components": [
@@ -634,11 +634,11 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-5",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-6",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.00000000000015e-08
+   "volume_m3": 6.300000000000117e-08
   },
   {
    "components": [
@@ -647,11 +647,11 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-6",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-8",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000149e-08
+   "volume_m3": 6.300000000000117e-08
   },
   {
    "components": [
@@ -660,11 +660,11 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-7",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-3",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000149e-08
+   "volume_m3": 6.300000000000115e-08
   },
   {
    "components": [
@@ -673,11 +673,11 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母16x8x3-8",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
+     "name": "固定五金-2/柜门_M5方母9x9x4-7",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
-   "volume_m3": 6.000000000000149e-08
+   "volume_m3": 6.30000000000004e-08
   },
   {
    "components": [
@@ -743,6 +743,110 @@
     }
    ],
    "volume_m3": 2.8687499999987623e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-3",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-6",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.7000000000001066e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-3",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-8",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.7000000000001066e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-3",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-3",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.700000000000106e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-3",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-7",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.7000000000000735e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-1",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.6999999999997072e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-5",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.6999999999997072e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-4",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.6999999999997072e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
+     "name": "固定五金-2/柜门_M5方母9x9x4-2",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 2.699999999999674e-08
   },
   {
    "components": [
@@ -834,110 +938,6 @@
     }
    ],
    "volume_m3": 1.2959069696057701e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-3",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-5",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.200000000000136e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-3",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-8",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.2000000000001358e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-3",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-7",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.2000000000001358e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-3",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-6",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.2000000000001358e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-2",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.199999999999603e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-3",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.199999999999603e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-4",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.199999999999603e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母16x8x3-1",
-     "path": "双开柜门/柜门_M5方母16x8x3.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.1999999999996028e-08
   },
   {
    "components": [

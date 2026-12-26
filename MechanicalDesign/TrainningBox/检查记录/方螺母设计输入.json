@@ -1,0 +1,20 @@
+{
+ "source": "fdd4b6e",
+ "units": "mm",
+ "sku": "824361139370/6080831344300",
+ "dimensions": [
+  9,
+  9,
+  4
+ ],
+ "thread": "M5x0.8, simplified bore 5.04",
+ "slot": [
+  6.4,
+  10.3,
+  1.7,
+  8.4
+ ],
+ "gap": 1,
+ "offset": 0.5,
+ "checks": "16 fasteners, rebuild and sampled interference"
+}
