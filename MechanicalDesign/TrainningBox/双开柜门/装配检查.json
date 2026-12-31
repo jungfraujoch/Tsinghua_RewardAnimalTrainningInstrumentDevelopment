@@ -828,12 +828,12 @@
   [
    "柜门_门板397x529_玻璃6",
    [
-    -417.5,
+    -419.4,
     -353.0,
-    -590.2,
-    -20.5,
+    -592.1,
+    -18.6,
     -347.0,
-    -61.2
+    -59.3
    ]
   ],
   [
@@ -949,12 +949,12 @@
   [
    "柜门_门板397x529_玻璃6",
    [
-    20.5,
+    18.6,
     -353.0,
-    -590.2,
-    417.5,
+    -592.1,
+    419.4,
     -347.0,
-    -61.2
+    -59.3
    ]
   ],
   [
@@ -2236,7 +2236,7 @@
   "双开柜门/柜门_M6x30.SLDPRT": "3895bc90025480773dc70adb7dbd28b4dba5c187d8cc0eceaa5fb142611cbcda",
   "双开柜门/柜门_T母M4.SLDPRT": "4f487e2bee8f0375a38a16ab1fad6efde4fd19d898e1d9412f2a33569dfcacd2",
   "双开柜门/柜门_T母M5.SLDPRT": "d09f31324654899d1895d1fd358726e76da2dc1e7d0d8b74ed942427ef137f3b",
-  "双开柜门/柜门_侧板_玻璃6.SLDPRT": "1bb619b668cae13c9262c7850e7d5c4eb74ddca339160558c9f543f93febf4a7",
+  "双开柜门/柜门_侧板_玻璃6.SLDPRT": "2b64ab5c9878e5167f8a6126e6376a772f5482e631300d2f44145d60aa25ec6d",
   "双开柜门/柜门_导轨.SLDPRT": "e84cd1bc7c2cbefd6a00b57ccd4aa273c2c274285262fce24eef8d456a2a7df2",
   "双开柜门/柜门_手拧钮.SLDPRT": "19dfcf960024c71842cbe614272c37847113e18326fa199a9a1bf7bd09334318",
   "双开柜门/柜门_扣座.SLDPRT": "8bfa6d533561af036755bcc95289dfe2e7f1506469b73f712b28f648ec5c5ae1",
@@ -2249,15 +2249,55 @@
   "双开柜门/柜门_海坦40轴节.SLDPRT": "8ad0ecedfc96df0f36eb2167285a395b4d4352139780a31b4d6291215c685132",
   "双开柜门/柜门_海坦40轴销.SLDPRT": "4341308cf7eaec36515397712010b6bab6dd1f15a1f199e3fb8cf3360c340195",
   "双开柜门/柜门_滑舌.SLDPRT": "7a934bbd04208d18394b94342387a03f44d6e8302dcb276a559470f163a5c22d",
-  "双开柜门/柜门_电气孔侧板_玻璃6.SLDPRT": "38c2030863f5e39d313bd3587dc4d9da16846a3b61bda9aac480e7c2497a424f",
+  "双开柜门/柜门_电气孔侧板_玻璃6.SLDPRT": "dd6740dafcf2edcc705571bac692d54ff055ff8268cb92cd0ca1ab4636492c23",
   "双开柜门/柜门_端盖2525.SLDPRT": "5f634e6f8b453f81da59929f7d3a8c05888a077bc0b7306a2a431247de31802a",
   "双开柜门/柜门_精切385.SLDPRT": "be97acb9823dc3f01d603e27fc8aa1436541b3b8102aee81da94db4f0bba007e",
   "双开柜门/柜门_精切567.SLDPRT": "60e44b32ead04abbacdb8e9f5694a7a7662159b9f6926565c16038ff864ca416",
-  "双开柜门/柜门_背板_玻璃6.SLDPRT": "5c932bdfe1e043fe5976bd43f9a030a207e2536736b9d852e248c63af7dccc76",
+  "双开柜门/柜门_背板_玻璃6.SLDPRT": "5da1387e84cf8f69362ef949926cd156d21c09ad6f523210489be43a179b171d",
   "双开柜门/柜门_背角板65.SLDPRT": "2cff594faa7274b14dababce90198476798dbf7e0ac62134c9998d388c83bb73",
   "双开柜门/柜门_银拉手90.SLDPRT": "5ce84de7bfaa7f87b4468f3a87f29b2c2f6d2cb4f585a22fc13c40bb4662b369",
-  "双开柜门/柜门_门板397x529_玻璃6.SLDPRT": "dc8da326bf3397a3713cd815a896e5f9baa9256e68ee5e14895883f4d6edb45e",
-  "双开柜门/柜门_顶板1-4_玻璃6.SLDPRT": "1409d105b5ec050df3418b44bacc2d21689c3a387f5e22b84d7e519f485b104a",
-  "训练箱.SLDASM": "ebb0fb9d5832516150889f0e8c508060cb4d2d49c449959db5efc7f1d56b3c7a"
+  "双开柜门/柜门_门板397x529_玻璃6.SLDPRT": "497f6be9c80a7e96e116eddd1ecac94c5704384831bc5560641def1ac73b66ad",
+  "双开柜门/柜门_顶板1-4_玻璃6.SLDPRT": "0224bc335c94ed858f070acc22bc844df2c3927e0a64fd705b15b808699daebf",
+  "训练箱.SLDASM": "f30969bf33547f54ad5964a4f4d56a997c32f7e4376a0593a1633ba0cf6f4edf"
+ },
+ "motion_baseline": "door、machine 为改尺寸前历史姿态，见 fa8fb1f",
+ "glass_update": {
+  "static_machine": 82,
+  "static_doors": 0,
+  "glass_collisions": 0,
+  "new_collisions": 0,
+  "removed": "FX5 与背板两处",
+  "edges_checked": 36,
+  "slot_bottom_gap_mm": 0.5,
+  "open_warning": 32,
+  "rebuild": true,
+  "mate_errors": 0,
+  "review": "pass"
+ },
+ "fx5_placeholder": {
+  "base": "c4761d8",
+  "translation_mm": [
+   0,
+   -2,
+   0
+  ],
+  "distance_mate_mm": 2,
+  "lug_gaps_mm": [
+   0.5,
+   0.5
+  ],
+  "back_holes_diameter_mm": [
+   125,
+   4.2,
+   4.2,
+   4.2,
+   4.2
+  ],
+  "back_mass_kg": 7.585574,
+  "static_machine": 82,
+  "new_collisions": 0,
+  "glass_or_fx5_collisions": 0,
+  "mate_errors": 0,
+  "reopen_review": "pass"
  }
 }

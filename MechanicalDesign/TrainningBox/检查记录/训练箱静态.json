@@ -1,7 +1,7 @@
 {
  "status": "completed",
  "skipped": false,
- "count": 84,
+ "count": 82,
  "interferences": [
   {
    "components": [
@@ -92,7 +92,7 @@
      "path": "整机/_________1-2_______________1_2074412808369254400.SLDPRT"
     }
    ],
-   "volume_m3": 9.234731921958101e-07
+   "volume_m3": 9.234731922199503e-07
   },
   {
    "components": [
@@ -461,32 +461,6 @@
   {
    "components": [
     {
-     "name": "柜门_背板_玻璃6-1",
-     "path": "双开柜门/柜门_背板_玻璃6.SLDPRT"
-    },
-    {
-     "name": "FX5-4AD-PT-ADP嘉立创FA（www.jlcfa.com）-1/fx5-4ad-adp_prt-1",
-     "path": "整机/fx5-4ad-adp_prt.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.5750000000006424e-07
-  },
-  {
-   "components": [
-    {
-     "name": "柜门_背板_玻璃6-1",
-     "path": "双开柜门/柜门_背板_玻璃6.SLDPRT"
-    },
-    {
-     "name": "FX5-4AD-PT-ADP嘉立创FA（www.jlcfa.com）-1/fx5-4ad-adp_prt-1",
-     "path": "整机/fx5-4ad-adp_prt.SLDPRT"
-    }
-   ],
-   "volume_m3": 1.575000000000007e-07
-  },
-  {
-   "components": [
-    {
      "name": "箱体-1",
      "path": "整机/箱体.SLDPRT"
     },
@@ -582,6 +556,19 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
+     "name": "固定五金-2/柜门_M5方母9x9x4-4",
+     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
+    }
+   ],
+   "volume_m3": 6.300000000000518e-08
+  },
+  {
+   "components": [
+    {
+     "name": "600铝型材-1",
+     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
+    },
+    {
      "name": "固定五金-2/柜门_M5方母9x9x4-5",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
@@ -596,19 +583,6 @@
     },
     {
      "name": "固定五金-2/柜门_M5方母9x9x4-1",
-     "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
-    }
-   ],
-   "volume_m3": 6.300000000000518e-08
-  },
-  {
-   "components": [
-    {
-     "name": "600铝型材-1",
-     "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
-    },
-    {
-     "name": "固定五金-2/柜门_M5方母9x9x4-4",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
@@ -751,7 +725,7 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母9x9x4-6",
+     "name": "固定五金-2/柜门_M5方母9x9x4-8",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
@@ -764,7 +738,7 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母9x9x4-8",
+     "name": "固定五金-2/柜门_M5方母9x9x4-6",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
@@ -803,7 +777,7 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母9x9x4-1",
+     "name": "固定五金-2/柜门_M5方母9x9x4-4",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
@@ -829,7 +803,7 @@
      "path": "整机/documents-export-2026-12-12/600铝型材.SLDPRT"
     },
     {
-     "name": "固定五金-2/柜门_M5方母9x9x4-4",
+     "name": "固定五金-2/柜门_M5方母9x9x4-1",
      "path": "双开柜门/柜门_M5方母9x9x4.SLDPRT"
     }
    ],
